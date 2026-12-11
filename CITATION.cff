@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use Wikidata–LiGre, please cite it using the metadata below, and also cite the LiGre Lemma Bank it links (see references)."
+type: dataset
+title: "Wikidata–LiGre: the Ancient Greek lexemes of Wikidata linked to the LiGre Lemma Bank"
+version: 0.1.0
+license: CC0-1.0
+url: "https://w3id.org/ligre/data/linksets/Wikidata/id/linkset"
+repository-code: "https://github.com/ligre-lod/wikidata"
+authors:
+  - family-names: Lemay
+    given-names: Paulien
+    orcid: "https://orcid.org/0009-0004-2388-9233"
+    affiliation: Ghent University
+abstract: >-
+  A linkset from the Ancient Greek lexemes of Wikidata to their lemmas in the
+  LiGre Lemma Bank for Ancient Greek, for every lexeme whose lemma and lexical
+  category match exactly one LiGre lemma, with a review table of the lexemes
+  that are not linked.
+keywords:
+  - Ancient Greek
+  - Wikidata
+  - lexemes
+  - lemmatization
+  - linked open data
+  - LiGre
+references:
+  - type: data
+    title: "LiGre Lemma Bank: a Lemma Bank for Ancient Greek as Linked Open Data"
+    version: 0.9.0
+    doi: 10.5281/zenodo.25093395
+    license: CC-BY-SA-4.0
+    repository: "https://github.com/ligre-lod/ligre_lemmabank"
+    authors:
+      - family-names: Lemay
+        given-names: Paulien
+      - family-names: Swaelens
+        given-names: Colin
+      - family-names: Mambrini
+        given-names: Francesco
+      - family-names: Passarotti
+        given-names: Marco

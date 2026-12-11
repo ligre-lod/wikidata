@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wikidata-to-ligre"
+version = "0.1.0"
+description = "Links the Ancient Greek lexemes of Wikidata to the LiGre lemma bank"
+requires-python = ">=3.10"
+dependencies = ["rdflib>=7.0"]
+
+[project.scripts]
+wikidata-to-ligre = "wikidata_to_ligre.__main__:main"
+
+[tool.setuptools]
+packages = [
+    "wikidata_to_ligre",
+    "wikidata_to_ligre.linking",
+    "wikidata_to_ligre.output",
+    "wikidata_to_ligre.sources",
+]

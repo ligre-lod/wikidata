@@ -109,8 +109,8 @@ Its other columns are `lemma`, `category` (the lexical category in Wikidata), `l
 
 A release is tagged `vX.Y.Z` with the version in `LINKSET_VERSION` (`wikidata_to_ligre/settings.py`), so that the
 download URL in the description points to the linkset of that release, and its changes are listed in
-`CHANGELOG.md`. The LiGre endpoint serves a release once its two files are copied into `ttl/linksets/` of the
-[lemma bank](https://github.com/ligre-lod/ligre_lemmabank) (see *Linksets in the endpoint* in its README).
+`CHANGELOG.md`. LiGre includes a release once its two files are copied into `ttl/linksets/` of the
+[lemma bank](https://github.com/ligre-lod/ligre_lemmabank) and the lemma bank has a new release (see its `RELEASING.md`).
 
 Releases are archived on [Zenodo](https://doi.org/10.5281/zenodo.25095566) through the GitHub integration, with the metadata in `.zenodo.json`; the citation
 metadata is in `CITATION.cff`.

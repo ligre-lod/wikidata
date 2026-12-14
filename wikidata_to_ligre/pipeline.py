@@ -6,6 +6,7 @@ from pathlib import Path
 from . import settings
 from .linking.matcher import NONE, ONE, OTHER_POS, SEVERAL, SHARED, match_all
 from .output.linkset import linkset_links, write_linkset
+from .output.quickstatements import write_quickstatements
 from .output.review import write_unmatched
 from .sources.ligre import LemmaBank
 from .sources.wikidata import read_lexemes, retrieved
@@ -17,6 +18,7 @@ class PipelineOptions:
     data_directory: Path
     review_directory: Path
     output_directory: Path
+    quickstatements_directory: Path
     refresh: bool
 
 
@@ -40,4 +42,5 @@ def run_pipeline(options):
     write_unmatched(options.review_directory / settings.UNMATCHED_FILENAME, matches)
     links = linkset_links(matches)
     write_linkset(options.output_directory, links, retrieved_on, lemma_bank.version)
+    write_quickstatements(options.quickstatements_directory, links)
     report(matches, links, options, retrieved_on)

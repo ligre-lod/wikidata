@@ -1,5 +1,7 @@
 # Wikidata to LiGre
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25095566.svg)](https://doi.org/10.5281/zenodo.25095566)
+
 [Wikidata](https://www.wikidata.org/) has about 11,600 lexemes for Ancient Greek (`dct:language wd:Q35497`), most of
 them with a link to the [LSJ Wiki](https://lsj.gr/) (`P11750`). This repository links them to lemmas of the LiGre
 Lemma Bank, and lists the ones it cannot link.
@@ -17,15 +19,17 @@ It reads the LiGre lemma bank from a local copy and the Wikidata lexemes from th
 | `ttl/Wikidata_LiGre.ttl` | the linkset: every lexeme that matches one LiGre lemma, linked to that lemma, with the description of the linkset |
 | `ttl/Wikidata_LiGre_description.ttl` | the description of the linkset on its own |
 | `review/unmatched.tsv` | the lexemes that are not linked |
+| `quickstatements/ligre_lemma_ids.tsv` | the LiGre lemma id of every linked lexeme, as commands for QuickStatements (see *Links on Wikidata*) |
 
 It prints how many lexemes it checked, how many it linked, and why the others are not linked.
 
 | Option | Default |
 |---|---|
-| `--ligre` | the lemma bank dump in `../ligre-webinterface/ligre_lemmabank/ttl/ligre_lemmabank.ttl` |
+| `--ligre` | the lemma bank dump in `../ligre_lemmabank/ttl/ligre_lemmabank.ttl` |
 | `--data-dir` | `data/`, which holds the snapshot of the Wikidata lexemes |
 | `--review-dir` | `review/` |
 | `--output-dir` | `ttl/` |
+| `--quickstatements-dir` | `quickstatements/` |
 | `--refresh` | download the lexemes from the Wikidata Query Service again instead of using the snapshot |
 
 ## Wikidata snapshot
@@ -75,9 +79,17 @@ Dublin Core and DCAT metadata: title, creator, publisher, licence, version, and 
 
 ## Links on Wikidata
 
-The linkset is the basis for adding the LiGre lemma ids to the lexemes on Wikidata itself, with an external
-identifier property like `P11033` (LiLa Linking Latin URI) for Latin. That property has to be proposed and accepted
-on Wikidata first.
+Wikidata has a property for LiGre lemma ids, [LiGre lemma ID](https://www.wikidata.org/wiki/Property:P15058)
+(`P15058`), like `P11033` (LiLa Linking Latin URI) for Latin. `quickstatements/ligre_lemma_ids.tsv` holds one command
+for every link of the linkset, to add the ids to the lexemes with
+[QuickStatements](https://quickstatements.toolforge.org/):
+
+```
+L1010881	P15058	"23952"
+```
+
+The file is made from the snapshot in `data/`. Before an import, run the pipeline with `--refresh`, so that the
+commands match the current lexemes.
 
 ## Review file
 
@@ -100,7 +112,7 @@ download URL in the description points to the linkset of that release, and its c
 `CHANGELOG.md`. The LiGre endpoint serves a release once its two files are copied into `ttl/linksets/` of the
 [lemma bank](https://github.com/ligre-lod/ligre_lemmabank) (see *Linksets in the endpoint* in its README).
 
-Releases are archived on Zenodo through the GitHub integration, with the metadata in `.zenodo.json`; the citation
+Releases are archived on [Zenodo](https://doi.org/10.5281/zenodo.25095566) through the GitHub integration, with the metadata in `.zenodo.json`; the citation
 metadata is in `CITATION.cff`.
 
 ## Licence
@@ -119,5 +131,5 @@ lexical categories and the metadata in `settings.py`:
   written representation;
 - `linking/matcher.py` matches a lexeme to the LiGre lemmas;
 - `output/` writes the results: `linkset.py` the Turtle linkset, `description.py` its description, `review.py` the
-  review file;
+  review file, `quickstatements.py` the commands for QuickStatements;
 - `rdf.py` holds the namespaces and the helpers for IRIs and text shared by these modules.

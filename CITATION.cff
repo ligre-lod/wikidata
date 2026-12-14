@@ -3,6 +3,8 @@ message: "If you use Wikidata–LiGre, please cite it using the metadata below, 
 type: dataset
 title: "Wikidata–LiGre: the Ancient Greek lexemes of Wikidata linked to the LiGre Lemma Bank"
 version: 0.1.0
+doi: 10.5281/zenodo.25095566
+date-released: 2026-12-11
 license: CC0-1.0
 url: "https://w3id.org/ligre/data/linksets/Wikidata/id/linkset"
 repository-code: "https://github.com/ligre-lod/wikidata"

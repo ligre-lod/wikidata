@@ -3,6 +3,17 @@
 All notable changes to the Wikidata–LiGre linkset are listed here. Releases follow
 [semantic versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- `quickstatements/ligre_lemma_ids.tsv`: the LiGre lemma id of every linked
+  lexeme, as commands to add them to Wikidata with the property LiGre lemma ID
+  (`P15058`).
+- The DOI of the releases on Zenodo.
+
+### Changed
+- The lemma bank is read from `../ligre_lemmabank`.
+
 ## [0.1.0] - 2026-12-11
 
 ### Added

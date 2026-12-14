@@ -17,6 +17,8 @@ def parse_arguments():
                         help="where the review file is written")
     parser.add_argument("--output-dir", type=Path, default=settings.DEFAULT_OUTPUT_DIRECTORY,
                         help="where the linkset is written")
+    parser.add_argument("--quickstatements-dir", type=Path, default=settings.DEFAULT_QUICKSTATEMENTS_DIRECTORY,
+                        help="where the commands for QuickStatements are written")
     parser.add_argument("--refresh", action="store_true",
                         help="download the lexemes from Wikidata again instead of using the snapshot")
     return parser.parse_args()
@@ -29,6 +31,7 @@ def main():
         data_directory=arguments.data_dir,
         review_directory=arguments.review_dir,
         output_directory=arguments.output_dir,
+        quickstatements_directory=arguments.quickstatements_dir,
         refresh=arguments.refresh,
     ))
 

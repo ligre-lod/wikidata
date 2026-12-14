@@ -3,11 +3,12 @@ from pathlib import Path
 REPOSITORY_DIRECTORY = Path(__file__).resolve().parent.parent
 LIGRE_LOD_DIRECTORY = REPOSITORY_DIRECTORY.parent
 
-DEFAULT_LIGRE_TURTLE = LIGRE_LOD_DIRECTORY / "ligre-webinterface" / "ligre_lemmabank" / "ttl" / "ligre_lemmabank.ttl"
+DEFAULT_LIGRE_TURTLE = LIGRE_LOD_DIRECTORY / "ligre_lemmabank" / "ttl" / "ligre_lemmabank.ttl"
 
 DEFAULT_DATA_DIRECTORY = REPOSITORY_DIRECTORY / "data"
 DEFAULT_REVIEW_DIRECTORY = REPOSITORY_DIRECTORY / "review"
 DEFAULT_OUTPUT_DIRECTORY = REPOSITORY_DIRECTORY / "ttl"
+DEFAULT_QUICKSTATEMENTS_DIRECTORY = REPOSITORY_DIRECTORY / "quickstatements"
 
 WIKIDATA_SPARQL_URL = "https://query.wikidata.org/sparql"
 WIKIDATA_USER_AGENT = "wikidata-to-ligre/0.1 (https://github.com/ligre-lod/wikidata)"
@@ -32,6 +33,8 @@ CATEGORY_POS = {
 UNMATCHED_FILENAME = "unmatched.tsv"
 LINKSET_FILENAME = "Wikidata_LiGre.ttl"
 DESCRIPTION_FILENAME = "Wikidata_LiGre_description.ttl"
+QUICKSTATEMENTS_FILENAME = "ligre_lemma_ids.tsv"
+LIGRE_LEMMA_PROPERTY = "P15058"
 
 LINKSET_VERSION = "0.1.0"
 LINKSET_IRI = "https://w3id.org/ligre/data/linksets/Wikidata/id/linkset"

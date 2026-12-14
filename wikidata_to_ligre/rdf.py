@@ -1,9 +1,11 @@
 import unicodedata
 
-from rdflib import Namespace
+from rdflib import Namespace, URIRef
+from rdflib.namespace import DCAT
 
 LILA = Namespace("http://lila-erc.eu/ontologies/lila/")
 ONTOLEX = Namespace("http://www.w3.org/ns/lemon/ontolex#")
+DCAT_VERSION = URIRef(f"{DCAT}version")
 
 
 def text_key(text):

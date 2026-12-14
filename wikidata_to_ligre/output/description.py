@@ -2,10 +2,9 @@ from rdflib import Graph, Literal, Namespace, URIRef
 from rdflib.namespace import DCAT, DCTERMS, FOAF, RDF, XSD
 
 from .. import settings
-from ..rdf import ONTOLEX
+from ..rdf import DCAT_VERSION, ONTOLEX
 
 VOID = Namespace("http://rdfs.org/ns/void#")
-DCAT_VERSION = URIRef(str(DCAT) + "version")
 TURTLE_FORMAT = URIRef("http://www.w3.org/ns/formats/Turtle")
 TURTLE_MEDIA_TYPE = URIRef("https://www.iana.org/assignments/media-types/text/turtle")
 ANCIENT_GREEK = URIRef("http://lexvo.org/id/iso639-3/grc")
@@ -22,7 +21,7 @@ def add_agent(graph, dataset, predicate, agent):
     graph.add((node, FOAF.name, Literal(agent["name"])))
 
 
-def describe_linkset(links, retrieved, ligre_version=None):
+def describe_linkset(links, retrieval_date, ligre_version=None):
     graph = Graph()
     for prefix, namespace in (("void", VOID), ("dcat", DCAT), ("dcterms", DCTERMS), ("foaf", FOAF),
                               ("ontolex", ONTOLEX), ("xsd", XSD)):
@@ -35,8 +34,11 @@ def describe_linkset(links, retrieved, ligre_version=None):
     graph.add((linkset, RDF.type, VOID.Linkset))
     graph.add((linkset, RDF.type, DCAT.Dataset))
     graph.add((linkset, DCTERMS.title, Literal(settings.LINKSET_TITLE, lang="en")))
-    description = settings.LINKSET_DESCRIPTION + (f" Wikidata as retrieved on {retrieved}." if retrieved else "")
-    description += f" LiGre Lemma Bank version {ligre_version}." if ligre_version else ""
+    description = settings.LINKSET_DESCRIPTION
+    if retrieval_date:
+        description += f" Wikidata as retrieved on {retrieval_date}."
+    if ligre_version:
+        description += f" LiGre Lemma Bank version {ligre_version}."
     graph.add((linkset, DCTERMS.description, Literal(description, lang="en")))
     for creator in settings.LINKSET_CREATORS:
         add_agent(graph, linkset, DCTERMS.creator, creator)

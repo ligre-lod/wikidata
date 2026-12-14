@@ -79,6 +79,6 @@ def read_lexemes(path, refresh=False):
                 for row in csv.DictReader(source, delimiter="\t")]
 
 
-def retrieved(path):
-    marker = path.with_name(settings.RETRIEVED_FILENAME)
-    return marker.read_text(encoding="utf-8").strip() if marker.exists() else None
+def read_retrieval_date(path):
+    date_file = path.with_name(settings.RETRIEVED_FILENAME)
+    return date_file.read_text(encoding="utf-8").strip() if date_file.exists() else None

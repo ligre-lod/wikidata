@@ -20,7 +20,7 @@ def has_pos(lemma, pos):
     return pos is not None and pos in lemma.pos.split("/")
 
 
-def match(lexeme, lemma_bank):
+def match_lexeme(lexeme, lemma_bank):
     candidates = tuple(sorted({lemma for form in lexeme.lemmas for lemma in lemma_bank.lemmas(form)},
                               key=lambda lemma: lemma.iri))
     same_pos = [lemma for lemma in candidates if has_pos(lemma, lexeme.ligre_pos)]
@@ -34,7 +34,8 @@ def match(lexeme, lemma_bank):
 
 
 def match_all(lexemes, lemma_bank):
-    matches = [match(lexeme, lemma_bank) for lexeme in lexemes]
-    targets = Counter(m.lemma.iri for m in matches if m.status == ONE)
-    return [Match(m.lexeme, SHARED, (m.lemma,)) if m.status == ONE and targets[m.lemma.iri] > 1 else m
-            for m in matches]
+    matches = [match_lexeme(lexeme, lemma_bank) for lexeme in lexemes]
+    lexemes_per_lemma = Counter(match.lemma.iri for match in matches if match.status == ONE)
+    return [Match(match.lexeme, SHARED, (match.lemma,))
+            if match.status == ONE and lexemes_per_lemma[match.lemma.iri] > 1 else match
+            for match in matches]

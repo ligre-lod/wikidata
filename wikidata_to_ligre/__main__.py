@@ -8,7 +8,8 @@ from .pipeline import PipelineOptions, run_pipeline
 def parse_arguments():
     parser = argparse.ArgumentParser(
         prog="python -m wikidata_to_ligre",
-        description="Link the Ancient Greek lexemes of Wikidata to the LiGre lemma bank and list those that do not match.",
+        description="Link the Ancient Greek lexemes of Wikidata to the LiGre lemma bank and list those that do not "
+                    "match.",
     )
     parser.add_argument("--ligre", type=Path, default=settings.DEFAULT_LIGRE_TURTLE, help="the LiGre lemma bank dump")
     parser.add_argument("--data-dir", type=Path, default=settings.DEFAULT_DATA_DIRECTORY,

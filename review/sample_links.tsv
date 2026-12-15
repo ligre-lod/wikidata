@@ -1,0 +1,101 @@
+n	lexeme	lexeme_lemma	lexical_category	ligre_id	ligre_lemma	ligre_pos	ligre_gender	judgement	note
+1	L1108600	σπάσις	noun	82104	σπάσις	NOUN	f	correct	
+2	L1104000	κλίσις	noun	49417	κλίσις	NOUN	f	correct	
+3	L1111147	σμερδνός	adjective	81844	σμερδνός	ADJ		correct	
+4	L1106814	ἀλωή	noun	4026	ἀλωή	NOUN	f	correct	
+5	L1111664	νευροειδής	adjective	59957	νευροειδής	ADJ		correct	
+6	L1111893	πολύγλωσσος	adjective	72325	πολύγλωσσος	ADJ		correct	
+7	L1108052	ἄπιος	noun	10452	ἄπιος	NOUN	f	correct	gender differs: LiGre f, Wikidata m (LSJ: ἡ, pear tree)
+8	L1112045	οὐροβόρος	adjective	64629	οὐροβόρος	ADJ		correct	
+9	L1104265	νεκύδαλος	noun	59655	νεκύδαλος	NOUN	m	correct	
+10	L1106107	ἀκόνη	noun	2809	ἀκόνη	NOUN	f	correct	
+11	L1103019	μῆλον	noun	57315	μῆλον	NOUN	n	correct	
+12	L1112367	ἱππόβοτος	adjective	43238	ἱππόβοτος	ADJ		correct	
+13	L1106631	στρωματόδεσμον	noun	83428	στρωματόδεσμον	NOUN	n	correct	
+14	L1103504	βούτυρον	noun	17669	βούτυρον	NOUN	n	correct	
+15	L1112132	καλάμινος	adjective	44699	καλάμινος	ADJ		correct	
+16	L1107105	μόσσυν	noun	58538	μόσσυν	NOUN	m	correct	
+17	L1102635	λαβύρινθος	noun	52356	λαβύρινθος	NOUN	m	correct	
+18	L1106426	λεπίδιον	noun	53109	λεπίδιον	NOUN	n	correct	
+19	L1112412	ποδήνεμος	adjective	71815	ποδήνεμος	ADJ		correct	
+20	L1103806	οἴκημα	noun	61492	οἴκημα	NOUN	n	correct	
+21	L1111974	ὀλύρινος	adjective	62425	ὀλύρινος	ADJ		correct	
+22	L1113043	ἐλεήμων	adjective	28597	ἐλεήμων	ADJ		correct	
+23	L1109794	ἐτάζω	verb	36771	ἐτάζω	VERB		correct	
+24	L1111077	μυστικός	adjective	59102	μυστικός	ADJ		correct	
+25	L1112713	ἑπτακότυλος	adjective	35916	ἑπτακότυλος	ADJ		correct	
+26	L1104573	ἰχθυμέδων	noun	43826	ἰχθυμέδων	NOUN	m	correct	
+27	L1110443	προσδιαλύω	verb	76128	προσδιαλύω	VERB		correct	
+28	L1108040	ὑδρόμφαλον	noun	91317	ὑδρόμφαλον	NOUN	n	correct	
+29	L1107132	λουτήρ	noun	54348	λουτήρ	NOUN	m	correct	
+30	L1102966	σελήνη	noun	80306	σελήνη	NOUN	f	correct	
+31	L1111925	λιγύς	adjective	53652	λιγύς	ADJ		correct	
+32	L1102892	δύσπνοια	noun	25020	δύσπνοια	NOUN	f	correct	
+33	L1112870	ἄπνοος	adjective	10555	ἄπνοος	ADJ		correct	
+34	L1105389	δέλλις	noun	20200	δέλλις	NOUN	f	correct	
+35	L1106580	γλυκυσίδη	noun	18951	γλυκυσίδη	NOUN	f	correct	
+36	L1110673	τύπτω	verb	90894	τύπτω	VERB		correct	
+37	L1109400	ἀρτύνω	verb	13630	ἀρτύνω	VERB		correct	
+38	L1104493	σάλπιγξ	noun	79938	σάλπιγξ	NOUN	f	correct	
+39	L1112909	ἠγάθεος	adjective	39819	ἠγάθεος	ADJ		correct	
+40	L1110371	πλάσσω	verb	71265	πλάσσω	VERB		correct	
+41	L1108757	ἑλώριον	noun	28907	ἑλώριον	NOUN	n	correct	
+42	L1103431	κροκόδιλος	noun	51201	κροκόδιλος	NOUN	m	correct	
+43	L1109971	κάτειμι	verb	47540	κάτειμι	VERB		correct	
+44	L1112487	ἐπιτάφιος	adjective	35287	ἐπιτάφιος	ADJ		correct	
+45	L1106198	πῶρος	noun	79002	πῶρος	NOUN	m	correct	
+46	L1112131	ἐπιμελής	adjective	34293	ἐπιμελής	ADJ		correct	
+47	L1105957	λύθρον	noun	54464	λύθρον	NOUN	n	correct	
+48	L1106224	κέρχνη	noun	48561	κέρχνη	NOUN	f	correct	
+49	L1105311	σενδούκη	noun	80379	σενδούκη	NOUN	f	correct	
+50	L1107690	μοκρότου	noun	58097	μοκρότου	NOUN	n	correct	
+51	L1103244	κλαγγή	noun	49159	κλαγγή	NOUN	f	correct	
+52	L1110226	ὄλλυμι	verb	62254	ὄλλυμι	VERB		correct	
+53	L1111306	θηριακός	adjective	41619	θηριακός	ADJ		correct	
+54	L1111305	χαμηλός	adjective	97353	χαμηλός	ADJ		correct	
+55	L1103870	ἀπομνημόνευμα	noun	11447	ἀπομνημόνευμα	NOUN	n	correct	
+56	L1111093	μωρός	adjective	59227	μωρός	ADJ		correct	
+57	L1103167	ἔρως	noun	36614	ἔρως	NOUN	m	correct	
+58	L1104636	χειροδόσιον	noun	97624	χειροδόσιον	NOUN	n	correct	
+59	L1108439	παιδοδιδάσκαλος	noun	65137	παιδοδιδάσκαλος	NOUN	m	correct	
+60	L1106884	κώδεια	noun	52106	κώδεια	NOUN	f	correct	
+61	L1102859	παῦσις	noun	68320	παῦσις	NOUN	f	correct	
+62	L1106721	ξυλοκόπος	noun	61047	ξυλοκόπος	NOUN	m	correct	
+63	L1103392	πρωταγωνιστής	noun	78053	πρωταγωνιστής	NOUN	m	correct	
+64	L1111242	ὁμογενής	adjective	62565	ὁμογενής	ADJ		correct	
+65	L1107419	ἔποχον	noun	35863	ἔποχον	NOUN	n	correct	
+66	L1110677	τύφω	verb	91013	τύφω	VERB		correct	
+67	L1102353	χαράδρα	noun	97378	χαράδρα	NOUN	f	correct	
+68	L1109795	ἑτεροζυγέω	verb	36832	ἑτεροζυγέω	VERB		correct	
+69	L1104236	πάθημα	noun	65052	πάθημα	NOUN	n	correct	
+70	L1102882	γόνος	noun	19181	γόνος	NOUN	m	correct	
+71	L1109723	ἐπιδιαλύω	verb	33453	ἐπιδιαλύω	VERB		correct	
+72	L1113320	ἐπιπεδικός	adjective	34566	ἐπιπεδικός	ADJ		correct	
+73	L1111760	ἰχθυστεφής	adjective	43858	ἰχθυστεφής	ADJ		correct	
+74	L1107918	γιγγίς	noun	18790	γιγγίς	NOUN	f	correct	
+75	L1107022	σφάκτρον	noun	87354	σφάκτρον	NOUN	n	correct	
+76	L1105080	σκόλοψ	noun	81509	σκόλοψ	NOUN	m	correct	
+77	L1110308	πατέομαι	verb	68209	πατέομαι	VERB		correct	
+78	L1107104	κορύφαινα	noun	50487	κορύφαινα	NOUN	f	correct	
+79	L1108634	ἐλευθεροστομία	noun	28650	ἐλευθεροστομία	NOUN	f	correct	
+80	L1105632	σκόπελος	noun	81525	σκόπελος	NOUN	m	correct	
+81	L1107590	τράχουρος	noun	89790	τράχουρος	NOUN	m	correct	
+82	L1103511	μαθηματικός	noun	54829	μαθηματικός	NOUN	m	correct	
+83	L1110571	συγκακουργέω	verb	83643	συγκακουργέω	VERB		correct	
+84	L1102545	κῶμος	noun	52210	κῶμος	NOUN	m	correct	
+85	L1107236	λοιβή	noun	54252	λοιβή	NOUN	f	correct	
+86	L1104387	ἡσυχία	noun	40664	ἡσυχία	NOUN	f	correct	
+87	L1111820	ἄζωτος	adjective	1534	ἄζωτος	ADJ		correct	
+88	L1110378	πληρόω	verb	71554	πληρόω	VERB		correct	
+89	L1110203	ξυρέω	verb	61118	ξυρέω	VERB		correct	
+90	L1108710	ἐκστρατεία	noun	28036	ἐκστρατεία	NOUN	f	correct	
+91	L1112026	μιαιφόνος	adjective	57522	μιαιφόνος	ADJ		correct	
+92	L1103693	ὄφελμα	noun	64686	ὄφελμα	NOUN	n	correct	
+93	L1105104	ἰπνίον	noun	43155	ἰπνίον	NOUN	n	correct	
+94	L1109509	δέφω	verb	20464	δέφω	VERB		correct	
+95	L1113312	εἰρωνικός	adjective	26517	εἰρωνικός	ADJ		correct	
+96	L1101844	μηχανή	noun	57492	μηχανή	NOUN	f	correct	
+97	L1110221	οἴχομαι	verb	61861	οἴχομαι	VERB		correct	
+98	L1102675	ἱερεύς	noun	42653	ἱερεύς	NOUN	m	correct	
+99	L1105671	γάρος	noun	18352	γάρος	NOUN	m	correct	
+100	L1105849	κεκρύφαλος	noun	48160	κεκρύφαλος	NOUN	m	correct	

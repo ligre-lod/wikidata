@@ -30,7 +30,14 @@ CATEGORY_POS = {
     "Q102047": ("suffix", None),
 }
 
+PROPERTIES_FILENAME = "wikidata_grc_properties.tsv"
+PROPERTIES_RETRIEVED_FILENAME = "wikidata_grc_properties.retrieved"
+GENDER_PROPERTY = "P5185"
+STRONGS_PROPERTY = "P11416"
+GENDER_ITEMS = {"Q499327": "masculine", "Q1775415": "feminine", "Q1775461": "neuter"}
+
 UNMATCHED_FILENAME = "unmatched.tsv"
+GENDER_DISAGREEMENTS_FILENAME = "gender_disagreements.tsv"
 LINKSET_FILENAME = "Wikidata_LiGre.ttl"
 DESCRIPTION_FILENAME = "Wikidata_LiGre_description.ttl"
 QUICKSTATEMENTS_FILENAME = "ligre_lemma_ids.tsv"

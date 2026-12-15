@@ -13,6 +13,7 @@ class LigreLemma:
     iri: str
     written_form: str
     pos: str
+    gender: str = ""
 
     @property
     def lemma_id(self):
@@ -39,8 +40,9 @@ class LemmaBank:
             if (lemma, OWL.deprecated, Literal(True)) in graph:
                 continue
             pos = "/".join(sorted(local_name(pos) for pos in graph.objects(lemma, LILA.hasPOS))) or "?"
+            gender = "/".join(sorted(local_name(gender) for gender in graph.objects(lemma, LILA.hasGender)))
             for written_form in map(text_key, graph.objects(lemma, ONTOLEX.writtenRep)):
-                lemmas_by_written_form[written_form].add(LigreLemma(str(lemma), written_form, pos))
+                lemmas_by_written_form[written_form].add(LigreLemma(str(lemma), written_form, pos, gender))
         version = graph.value(URIRef(settings.LIGRE_LEMMA_BANK_IRI), DCAT_VERSION)
         return cls(dict(lemmas_by_written_form), str(version) if version else None)
 

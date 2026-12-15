@@ -22,6 +22,8 @@ def parse_arguments():
                         help="where the commands for QuickStatements are written")
     parser.add_argument("--refresh", action="store_true",
                         help="download the lexemes from Wikidata again instead of using the snapshot")
+    parser.add_argument("--refresh-properties", action="store_true",
+                        help="download the gender and Strong's numbers of the lexemes again instead of using the snapshot")
     return parser.parse_args()
 
 
@@ -34,6 +36,7 @@ def main():
         output_directory=arguments.output_dir,
         quickstatements_directory=arguments.quickstatements_dir,
         refresh=arguments.refresh,
+        refresh_properties=arguments.refresh_properties,
     ))
 
 

@@ -6,6 +6,15 @@ All notable changes to the Wikidata–LiGre linkset are listed here. Releases fo
 ## [Unreleased]
 
 ### Added
+- A snapshot of the gender (`P5185`) and the Strong's numbers (`P11416`) of the
+  lexemes (`data/wikidata_grc_properties.tsv`, retrieved on 2026-12-15), apart
+  from the snapshot of the lexemes, so the linkset is unchanged. The pipeline
+  compares the gender of the linked nouns with LiGre (5,846 of 5,902 agree),
+  lists the 56 disagreements in `review/gender_disagreements.tsv` for review in
+  `review/decisions_gender.tsv`, and counts the LiGre lemmas linked to a lexeme
+  with a Strong's number (2,158).
+- The manual review of two random samples of 100 (`review/sample_links.tsv`,
+  `review/sample_unmatched.tsv`).
 - `quickstatements/ligre_lemma_ids.tsv`: the LiGre lemma id of every linked
   lexeme, as commands to add them to Wikidata with the property LiGre lemma ID
   (`P15058`).

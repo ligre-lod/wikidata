@@ -1,0 +1,101 @@
+n	lexeme	lexeme_lemma	lexical_category	judgement	ligre_counterpart	correction	note
+1	L1110233	ὀμνύω	verb	other lemma form of a LiGre verb	ὄμνυμι (62554)	add, add-variant	
+2	L1106811	κληΐς	noun	epic / dialectal / spelling variant	κλείς (49250)	add-wr	
+3	L1108885	χνόη	noun	missing from LiGre		add	
+4	L1113337	ἐγρεκύδοιμος	adjective	missing from LiGre		add	
+5	L1105585	γλωχίς	noun	missing from LiGre		add	
+6	L1111244	πρηνής	adjective	epic / dialectal / spelling variant	πρανής (73644)	add-wr	
+7	L1110197	ξυνεπιτίθημι	verb	epic / dialectal / spelling variant	συνεπιτίθημι (86192)	add-wr	
+8	L1110748	χάζομαι	verb	other lemma form of a LiGre verb	χάζω (97011)	add, add-variant	
+9	L1110489	ῥωμαΐζω	verb	missing from LiGre		add	
+10	L1108218	Τρανίψαι	noun	proper name / ethnonym		none	
+11	L1110969	Σαρωνικός	adjective	proper name / ethnonym		none	
+12	L1111697	ποσός	adjective	missing from LiGre		add	indefinite; distinct from πόσος (accent); added as DET
+13	L1102121	γέννασις	noun	epic / dialectal / spelling variant	γέννησις (18567)	add-wr	
+14	L1101852	ἐρώμενος	noun	missing from LiGre		add	participle of ἐράω used as a noun; added as NOUN
+15	L1110202	ξυντίθημι	verb	epic / dialectal / spelling variant	συντίθημι (86828)	add-wr	
+16	L3144	Γρηγόριος	proper noun	proper name / ethnonym		none	
+17	L1112122	κομόων	adjective	inflected form as lemma		none	
+18	L1112840	κτίδεος	adjective	missing from LiGre		add	
+19	L1108286	γαρουλέου	noun	error in Wikidata		none	not an LSJ headword; probably an inflected form
+20	L305	ἔτυμον	noun	noun use of a LiGre adjective	ἔτυμος (36979)	add, add-variant	
+21	L1108832	ποτόν	noun	noun use of a LiGre adjective	ποτός (73575)	add, add-variant	
+22	L1110843	Ἀλεξανδρῖνος	adjective	proper name / ethnonym		none	
+23	L1107018	σκυτοτόμος	noun	missing from LiGre		add	
+24	L1106780	ἱστόποδες	noun	inflected form as lemma		none	
+25	L1104097	ἀγαθοποιΐα	noun	epic / dialectal / spelling variant	ἀγαθοποιία (191)	add-wr	
+26	L1109402	ἀρύτω	verb	other lemma form of a LiGre verb	ἀρύω (13656)	add, add-variant	
+27	L1112082	ξύμμαχος	adjective	epic / dialectal / spelling variant	σύμμαχος (84342)	add-wr	
+28	L1104906	εὐθεῖα	noun	noun use of a LiGre adjective	εὐθύς (37686)	add, add-variant	
+29	L1107437	πέλλυτρα	noun	missing from LiGre		add	
+30	L1113092	τριακοντούτης	adjective	epic / dialectal / spelling variant	τριακονταέτης (89881)	add-wr	
+31	L1095692	Βηρυτός	noun	proper name / ethnonym		none	
+32	L1108075	Σατταγύδαι	noun	proper name / ethnonym		none	
+33	L1108747	ἀφραδίη	noun	epic / dialectal / spelling variant	ἀφραδία (15900)	add-wr	
+34	L1103784	ἔντομον	noun	noun use of a LiGre adjective	ἔντομος (30921)	add, add-variant	
+35	L1102301	ὀνομαστικόν	noun	noun use of a LiGre adjective	ὀνομαστικός (63079)	add, add-variant	
+36	L1106374	δελφίνιον	noun	missing from LiGre		add	
+37	L1102306	Τρωάς	noun	epic / dialectal / spelling variant	Τρῳάς (90751)	add-wr	
+38	L1108288	Δανθηλῆται	noun	proper name / ethnonym		none	
+39	L1108280	Κρόβυζοι	noun	proper name / ethnonym		none	
+40	L1108500	κόχλιας	noun	missing from LiGre		add	accent error in Wikidata; added as κοχλίας (LSJ)
+41	L1103147	φασιανός	noun	noun use of a LiGre adjective	Φασιανός (94836)	add, add-variant	
+42	L1113238	ἀβαδής	adjective	missing from LiGre		add	
+43	L1107362	βηλός	noun	epic / dialectal / spelling variant	βαλός (16536)	add-wr	
+44	L1108382	πρυλέες	noun	inflected form as lemma		none	
+45	L1232250	-ακός	suffix	other		none	suffix
+46	L1105130	τραύξανα	noun	missing from LiGre		add	
+47	L1106434	ἄλιξ	noun	missing from LiGre		add	
+48	L1107130	ὄβρια	noun	missing from LiGre		none	LSJ: see ὀβρίκαλα, also missing; not added
+49	L1110201	ξυνοικίζω	verb	epic / dialectal / spelling variant	συνοικίζω (86611)	add-wr	
+50	L1105645	ἀμίλλακα	noun	error in Wikidata		none	not an LSJ headword; probably an inflected form
+51	L1106686	Μῆνιγξ	noun	proper name / ethnonym		none	the island Meninx, not μῆνιγξ (membrane)
+52	L1106442	κρέμβαλα	noun	missing from LiGre		add	
+53	L1108603	καιετός	noun	other		none	LSJ: see καιάδας; not added
+54	L1111920	ἀργυροῦς	adjective	epic / dialectal / spelling variant	ἀργύρεος (100421)	add-wr	
+55	L1103007	νυχθήμερον	noun	noun use of a LiGre adjective	νυχθήμερος (60703)	add, add-variant	
+56	L1102422	Πελληνεύς	noun	proper name / ethnonym		none	
+57	L1108183	ἄεθλος	noun	epic / dialectal / spelling variant	ἆθλος (1696)	add-wr	
+58	L1403699	Ἰκόνιον	proper noun	proper name / ethnonym		none	
+59	L1102460	Ταρσεύς	noun	proper name / ethnonym		none	
+60	L1503383	Ἄβελ	proper noun	proper name / ethnonym		none	
+61	L1095728	Ἠδωνός	noun	proper name / ethnonym		none	
+62	L1109490	δαΐζω	verb	missing from LiGre		add	
+63	L1108192	μέλπηθρα	noun	missing from LiGre		add	
+64	L1113268	αἰείμνηστος	adjective	epic / dialectal / spelling variant	ἀείμνηστος (1366)	add-wr	
+65	L1110034	κρεμῶ	verb	inflected form as lemma		none	
+66	L1107121	ἠθμός	noun	missing from LiGre		add	
+67	L1102438	Πίερες	noun	proper name / ethnonym		none	
+68	L1107711	μόρρια	noun	missing from LiGre		add	
+69	L1112742	πίνινος	adjective	missing from LiGre		add	
+70	L1103767	πετεινόν	noun	noun use of a LiGre adjective	πετεινός (70626)	add, add-variant	
+71	L43514	μαχία	suffix	other		none	suffix
+72	L1112618	ξυγγενής	adjective	epic / dialectal / spelling variant	συγγενής (83567)	add-wr	
+73	L1104431	ἀντίπατρος	noun	proper name / ethnonym		none	the name Ἀντίπατρος, written in lowercase
+74	L1108079	Παντίμαθοι	noun	proper name / ethnonym		none	
+75	L1108946	τερέβινθος	noun	epic / dialectal / spelling variant	τέρμινθος (88639)	add-wr	
+76	L1107867	δοῦμος	noun	missing from LiGre		add	
+77	L1109810	ἔφαγον	verb	inflected form as lemma		none	
+78	L1108778	δωδεκάεδρον	noun	noun use of a LiGre adjective	δωδεκάεδρος (25273)	add, add-variant	
+79	L1108032	Καβάλιοι	noun	proper name / ethnonym		none	
+80	L1107736	μῦα	noun	epic / dialectal / spelling variant	μυῖα (58748)	add-wr	
+81	L1412206	δέκα	noun	missing from LiGre		add	Wikidata gives it as a noun; added as NUM
+82	L1095715	Δελφίς	noun	proper name / ethnonym		none	fem. of the adjective Δελφός (Delphian), not δελφίς (dolphin)
+83	L1095666	Ἀλβανός	noun	proper name / ethnonym		none	
+84	L1113205	Λευκάδιος	adjective	proper name / ethnonym		none	
+85	L1108361	ἀρτίαλα	noun	missing from LiGre		add	
+86	L1109711	ἐπέσσυτο	verb	inflected form as lemma		none	
+87	L1104790	δίπολις	noun	missing from LiGre		add	
+88	L1105687	δέρη	noun	epic / dialectal / spelling variant	δειρή (20046)	add-wr	
+89	L1111577	Ξενοφώντειος	adjective	proper name / ethnonym		none	
+90	L1102447	Σαμόθρᾳξ	noun	proper name / ethnonym		none	
+91	L1108498	βακχεία	noun	epic / dialectal / spelling variant	Βακχεία (16446)	add-wr	
+92	L1110187	ξυγγράφω	verb	epic / dialectal / spelling variant	συγγράφω (83610)	add-wr	
+93	L1108018	ἐγκοίλια	noun	noun use of a LiGre adjective	ἐγκοίλιος (25808)	add, add-variant	
+94	L1104260	τρίβραχυς	noun	missing from LiGre		add	
+95	L1106588	νεότας	noun	epic / dialectal / spelling variant	νεότης (59890)	add-wr	
+96	L1111321	κατηχητικός	adjective	missing from LiGre		add	
+97	L1113314	ῥοδόπαχυς	adjective	missing from LiGre		add	Doric for ῥοδόπηχυς, which is added; the Doric spelling follows once it has an id
+98	L1112474	ὀξυόεις	adjective	missing from LiGre		add	
+99	L1101953	μάγος	noun	epic / dialectal / spelling variant	Μάγος (54782)	add, add-variant, add-wr	
+100	L1112711	τρύγινος	adjective	missing from LiGre		add	

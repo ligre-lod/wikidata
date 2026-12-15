@@ -20,8 +20,10 @@ It reads the LiGre lemma bank from a local copy and the Wikidata lexemes from th
 | `ttl/Wikidata_LiGre_description.ttl` | the description of the linkset on its own |
 | `review/unmatched.tsv` | the lexemes that are not linked |
 | `quickstatements/ligre_lemma_ids.tsv` | the LiGre lemma id of every linked lexeme, as commands for QuickStatements (see *Links on Wikidata*) |
+| `review/gender_disagreements.tsv` | the linked nouns whose gender differs between LiGre and Wikidata (see *Gender and Strong's numbers*) |
 
-It prints how many lexemes it checked, how many it linked, and why the others are not linked.
+It prints how many lexemes it checked, how many it linked, and why the others are not linked, and then how many
+linked nouns agree in gender and how many LiGre lemmas are linked to a lexeme with a Strong's number.
 
 | Option | Default |
 |---|---|
@@ -31,6 +33,7 @@ It prints how many lexemes it checked, how many it linked, and why the others ar
 | `--output-dir` | `ttl/` |
 | `--quickstatements-dir` | `quickstatements/` |
 | `--refresh` | download the lexemes from the Wikidata Query Service again instead of using the snapshot |
+| `--refresh-properties` | download the gender and Strong's numbers of the lexemes again instead of using their snapshot |
 
 ## Wikidata snapshot
 
@@ -39,6 +42,21 @@ Wikidata changes every day, so the lexemes are read from a snapshot, which makes
 NFC; several are separated by ` | `), its lexical category (a Wikidata item) and its LSJ Wiki ids.
 `data/wikidata_grc_lexemes.retrieved` holds the date of the download, which the description of the linkset
 states. The snapshot is downloaded when it is missing or with `--refresh`.
+
+## Gender and Strong's numbers
+
+The gender (`P5185`) and the Strong's numbers (`P11416`) of the lexemes are read from a second snapshot,
+`data/wikidata_grc_properties.tsv` (one row per lexeme that has either: its id, its genders and its Strong's
+numbers), with its date in `data/wikidata_grc_properties.retrieved`. It is separate from the snapshot of the
+lexemes, so that adding it did not change the linkset; it is downloaded when it is missing or with
+`--refresh-properties`. They play no part in the linking.
+
+For every linked noun with one gender in LiGre and one in Wikidata, the pipeline compares the two and writes the
+disagreements to `review/gender_disagreements.tsv` (lemma, lexeme, LiGre id, both genders and a Logeion link).
+Like the review of PapyGreek, each disagreement is checked by hand against LSJ in `review/decisions_gender.tsv`,
+which the pipeline never writes: `decision` is `ligre` (LiGre is right), `wikidata` (Wikidata is right, LiGre is
+corrected to `new_gender`), `both` (LSJ gives both genders) or `unsure`, with a `note`; `lsj_head` holds the start
+of the LSJ entry. Corrections to LiGre go into a correction file of the lemma bank.
 
 ## How the lexemes are matched
 
@@ -59,6 +77,29 @@ LiGre lemma.
 
 A lexeme is linked when it matches exactly one LiGre lemma and no other lexeme matches that LiGre lemma, so that the
 links are one-to-one.
+
+### Decisions on unmatched lexemes (not yet implemented)
+
+From the review of a sample of the unmatched lexemes (`review/sample_unmatched.tsv`, see *Manual review of samples*). How LiGre models each case is
+set out in *Which action to use* in `data/corrections/README.md` of the lemma bank.
+
+- **Spelling variants of a lexeme that is already linked** (ξυγγράφω next to συγγράφω, which Wikidata has as two
+  lexemes): the variant becomes a written representation of the LiGre lemma, but the variant lexeme is not linked.
+  The links stay one-to-one, and `P15058` has a distinct-values constraint on Wikidata. Once the variant is a
+  written representation, both lexemes match the same lemma, which would make both `shared` and drop the existing
+  link: the matcher needs a tie-break that links the lexeme whose lemma is the label of the LiGre lemma and lists
+  the other as a variant.
+- **Spelling variants without a lexeme for the usual spelling** (ἀφραδίη, ἀγαθοποιΐα): the variant becomes a
+  written representation of the LiGre lemma, after which the lexeme matches as usual.
+- **Pronominal adjectives** (πόσος): Wikidata gives them as adjectives, LiGre as `DET` (as LiLa does for
+  *quantus*). The mapping of the lexical categories should let a Wikidata adjective match a LiGre `DET`.
+- **Capitalisation**: matching stays case-sensitive, since a capital can mark another word (Δελφίς, *Delphian*;
+  δελφίς, *dolphin*) and Wikidata gives most names as nouns, so that matching without case would link Βίβλος (the
+  city) to βίβλος (*book*). Where the two are the same lemma (βακχεία, μάγος), the lowercase or capitalised form
+  becomes a written representation of the LiGre lemma, after which the lexeme matches as usual.
+- **Proper names and ethnonyms**: Wikidata mostly gives them as nouns (`Q1084`), not as proper nouns. Once LiGre
+  has proper names (`PROPN`), a Wikidata noun should also match a LiGre `PROPN`. Ethnonyms are often lemmatised in
+  the plural on Wikidata (Βαστάρναι).
 
 ## Linkset
 
@@ -104,6 +145,21 @@ commands match the current lexemes.
 
 Its other columns are `lemma`, `category` (the lexical category in Wikidata), `lexeme` (the IRI of the lexeme),
 `ligre_lemmas` (the matching LiGre lemmas: written representation, part of speech and id) and `lsj_wiki_id`.
+
+### Manual review of samples
+
+Two random samples of 100, drawn with `random.Random(20261215)` (`sample` on the links of `ttl/Wikidata_LiGre.ttl`,
+then on the `none` rows of `review/unmatched.tsv`, for linkset 0.1.0 and the snapshot of 2026-11-13), were reviewed
+by hand on 15 December 2026:
+
+| File | Content |
+|---|---|
+| `review/sample_links.tsv` | 100 links, each judged `correct` or not: same word and part of speech (Wikidata lexemes rarely have senses, so homographs with the same part of speech cannot be told apart) |
+| `review/sample_unmatched.tsv` | 100 lexemes that match no LiGre lemma, each with the reason (`judgement`), the LiGre lemma it is a form of (`ligre_counterpart`) and the correction made in the lemma bank (`correction`, in `data/corrections/2026-12-15_wikidata-review.tsv`) |
+
+All 100 links are correct; one differs in gender (ἄπιος). Of the 100 unmatched lexemes, 36 are a form of a LiGre
+lemma (23 spelling variants, 10 nouns from LiGre adjectives, 3 other lemma forms of LiGre verbs), 23 are proper names
+or names of peoples, 30 are missing from LiGre, and 11 are inflected forms, affixes or errors in Wikidata.
 
 ## Release
 

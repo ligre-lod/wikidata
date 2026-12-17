@@ -55,7 +55,8 @@ For every linked noun with one gender in LiGre and one in Wikidata, the pipeline
 disagreements to `review/gender_disagreements.tsv` (lemma, lexeme, LiGre id, both genders and a Logeion link).
 Like the review of PapyGreek, each disagreement is checked by hand against LSJ in `review/decisions_gender.tsv`,
 which the pipeline never writes: `decision` is `ligre` (LiGre is right), `wikidata` (Wikidata is right, LiGre is
-corrected to `new_gender`), `both` (LSJ gives both genders) or `unsure`, with a `note`; `lsj_head` holds the start
+corrected to `new_gender`), `both` (LSJ gives both genders), `pos` (LiGre's part of speech is wrong: the word is
+not a noun) or `unsure`, with a `note`; `lsj_head` holds the start
 of the LSJ entry. Corrections to LiGre go into a correction file of the lemma bank.
 
 ## How the lexemes are matched

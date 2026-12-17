@@ -77,9 +77,11 @@ LiGre lemma.
 | coordinating conjunction (`Q28833099`) | `lila:coordinating_conjunction` |
 
 A lexeme is linked when it matches exactly one LiGre lemma and no other lexeme matches that LiGre lemma, so that the
-links are one-to-one.
+links are one-to-one. When several lexemes match the same LiGre lemma, because Wikidata has a spelling variant as a
+lexeme of its own (ξυγγράφω next to συγγράφω) and LiGre has it as a written representation, the lexeme whose lemma is
+the label (`rdfs:label`) of the LiGre lemma is linked, if there is exactly one; the others are `shared`.
 
-### Decisions on unmatched lexemes (not yet implemented)
+### Decisions on unmatched lexemes
 
 From the review of a sample of the unmatched lexemes (`review/sample_unmatched.tsv`, see *Manual review of samples*). How LiGre models each case is
 set out in *Which action to use* in `data/corrections/README.md` of the lemma bank.
@@ -87,9 +89,8 @@ set out in *Which action to use* in `data/corrections/README.md` of the lemma ba
 - **Spelling variants of a lexeme that is already linked** (ξυγγράφω next to συγγράφω, which Wikidata has as two
   lexemes): the variant becomes a written representation of the LiGre lemma, but the variant lexeme is not linked.
   The links stay one-to-one, and `P15058` has a distinct-values constraint on Wikidata. Once the variant is a
-  written representation, both lexemes match the same lemma, which would make both `shared` and drop the existing
-  link: the matcher needs a tie-break that links the lexeme whose lemma is the label of the LiGre lemma and lists
-  the other as a variant.
+  written representation, both lexemes match the same lemma: the matcher links the lexeme whose lemma is the label
+  of the LiGre lemma and lists the other as `shared` (see *How the lexemes are matched*).
 - **Spelling variants without a lexeme for the usual spelling** (ἀφραδίη, ἀγαθοποιΐα): the variant becomes a
   written representation of the LiGre lemma, after which the lexeme matches as usual.
 - **Pronominal adjectives** (πόσος): Wikidata gives them as adjectives, LiGre as `DET` (as LiLa does for

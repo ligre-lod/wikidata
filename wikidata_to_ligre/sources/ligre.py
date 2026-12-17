@@ -2,7 +2,7 @@ from collections import defaultdict
 from dataclasses import dataclass
 
 from rdflib import Graph, Literal, URIRef
-from rdflib.namespace import OWL, RDF
+from rdflib.namespace import OWL, RDF, RDFS
 
 from .. import settings
 from ..rdf import DCAT_VERSION, LILA, ONTOLEX, local_name, text_key
@@ -14,6 +14,7 @@ class LigreLemma:
     written_form: str
     pos: str
     gender: str = ""
+    label: str = ""
 
     @property
     def lemma_id(self):
@@ -41,8 +42,9 @@ class LemmaBank:
                 continue
             pos = "/".join(sorted(local_name(pos) for pos in graph.objects(lemma, LILA.hasPOS))) or "?"
             gender = "/".join(sorted(local_name(gender) for gender in graph.objects(lemma, LILA.hasGender)))
+            label = text_key(graph.value(lemma, RDFS.label) or "")
             for written_form in map(text_key, graph.objects(lemma, ONTOLEX.writtenRep)):
-                lemmas_by_written_form[written_form].add(LigreLemma(str(lemma), written_form, pos, gender))
+                lemmas_by_written_form[written_form].add(LigreLemma(str(lemma), written_form, pos, gender, label))
         version = graph.value(URIRef(settings.LIGRE_LEMMA_BANK_IRI), DCAT_VERSION)
         return cls(dict(lemmas_by_written_form), str(version) if version else None)
 

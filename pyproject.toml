@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "wikidata-to-ligre"
-version = "0.1.0"
+version = "0.2.0"
 description = "Links the Ancient Greek lexemes of Wikidata to the LiGre lemma bank"
 requires-python = ">=3.10"
 dependencies = ["rdflib>=7.0"]

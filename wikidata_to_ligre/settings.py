@@ -43,14 +43,14 @@ DESCRIPTION_FILENAME = "Wikidata_LiGre_description.ttl"
 QUICKSTATEMENTS_FILENAME = "ligre_lemma_ids.tsv"
 LIGRE_LEMMA_PROPERTY = "P15058"
 
-LINKSET_VERSION = "0.1.0"
+LINKSET_VERSION = "0.2.0"
 LINKSET_IRI = "https://w3id.org/ligre/data/linksets/Wikidata/id/linkset"
 LINKSET_DISTRIBUTION_IRI = "https://w3id.org/ligre/data/linksets/Wikidata/id/distribution"
 LINKSET_TITLE = "Wikidata–LiGre linkset"
 LINKSET_DESCRIPTION = (
     "Links from the Ancient Greek lexemes of Wikidata to their lemmas in the LiGre Lemma Bank for Ancient Greek: "
     "one link for every lexeme whose lemma and lexical category match exactly one LiGre lemma, and whose LiGre "
-    "lemma matches no other lexeme."
+    "lemma matches no other lexeme or, if it does, whose lemma is the only one that is the label of that LiGre lemma."
 )
 LINKSET_REPOSITORY_URL = "https://github.com/ligre-lod/wikidata"
 LINKSET_DOWNLOAD_URL = (

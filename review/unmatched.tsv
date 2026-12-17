@@ -1,20 +1,36 @@
 matches	lemma	category	lexeme	ligre_lemmas	lsj_wiki_id
+shared	αἰείμνηστος	adjective	http://www.wikidata.org/entity/L1113268	αἰείμνηστος adjective 1366	αἰείμνηστος
+shared	γέννασις	noun	http://www.wikidata.org/entity/L1102121	γέννασις noun 18567	γέννασις
+shared	δέρη	noun	http://www.wikidata.org/entity/L1105687	δέρη noun 20046	δέρη
 shared	θεῖον	noun	http://www.wikidata.org/entity/L1102186	θεῖον noun 41016	θεῖον
 shared	θεῖον	noun	http://www.wikidata.org/entity/L1102187	θεῖον noun 41016	θεῖον
 shared	κάμπος	noun	http://www.wikidata.org/entity/L1104888	κάμπος noun 45120	κάμπος
 shared	κάμπος	noun	http://www.wikidata.org/entity/L1104889	κάμπος noun 45120	κάμπος
+shared	κληΐς	noun	http://www.wikidata.org/entity/L1106811	κληΐς noun 49250	κληΐς
+shared	μάγος	noun	http://www.wikidata.org/entity/L1101953	μάγος noun 54782	μάγος
 shared	μύξα	noun	http://www.wikidata.org/entity/L1104510	μύξα noun 58839	μύξα
 shared	μύξα	noun	http://www.wikidata.org/entity/L1104511	μύξα noun 58839	μύξα
+shared	μῦα	noun	http://www.wikidata.org/entity/L1107736	μῦα noun 58748	μῦα
+shared	νεότας	noun	http://www.wikidata.org/entity/L1106588	νεότας noun 59890	νεότας
+shared	ξυγγενής	adjective	http://www.wikidata.org/entity/L1112618	ξυγγενής adjective 83567	ξυγγενής
+shared	ξυγγράφω	verb	http://www.wikidata.org/entity/L1110187	ξυγγράφω verb 83610	ξυγγράφω
+shared	ξυνεπιτίθημι	verb	http://www.wikidata.org/entity/L1110197	ξυνεπιτίθημι verb 86192	ξυνεπιτίθημι
+shared	ξυνοικίζω	verb	http://www.wikidata.org/entity/L1110201	ξυνοικίζω verb 86611	ξυνοικίζω
+shared	ξυντίθημι	verb	http://www.wikidata.org/entity/L1110202	ξυντίθημι verb 86828	ξυντίθημι
+shared	ξύμμαχος	adjective	http://www.wikidata.org/entity/L1112082	ξύμμαχος adjective 84342	ξύμμαχος
+shared	πρηνής	adjective	http://www.wikidata.org/entity/L1111244	πρηνής adjective 73644	πρηνής
 shared	πυρά	noun	http://www.wikidata.org/entity/L1101993	πυρά noun 78614	πυρά
 shared	πυρά	noun	http://www.wikidata.org/entity/L1101994	πυρά noun 78614	πυρά
-shared	πυρρός	adjective	http://www.wikidata.org/entity/L1111866	πυρρός adjective 78880	πυρρός
 shared	πυρσός	adjective	http://www.wikidata.org/entity/L1112643	πυρσός adjective 78880	πυρσός
 shared	πόσις	noun	http://www.wikidata.org/entity/L1102663	πόσις noun 73436	πόσις
 shared	πόσις	noun	http://www.wikidata.org/entity/L1102664	πόσις noun 73436	πόσις
+shared	τερέβινθος	noun	http://www.wikidata.org/entity/L1108946	τερέβινθος noun 88639	τερέβινθος
+shared	τριακοντούτης	adjective	http://www.wikidata.org/entity/L1113092	τριακοντούτης adjective 89881	τριακοντούτης
 shared	ἀγαθίς	noun	http://www.wikidata.org/entity/L1107717	ἀγαθίς noun 174	ἀγαθίς
 shared	ἀγαθίς	noun	http://www.wikidata.org/entity/L1107718	ἀγαθίς noun 174	ἀγαθίς
-shared	ἀγενησία	noun	http://www.wikidata.org/entity/L1104162	ἀγενησία noun 355	ἀγενησία
 shared	ἀγεννησία	noun	http://www.wikidata.org/entity/L1104164	ἀγεννησία noun 355	ἀγεννησία
+shared	ἀργυροῦς	adjective	http://www.wikidata.org/entity/L1111920	ἀργυροῦς adjective 100421	ἀργυροῦς
+shared	ἄεθλος	noun	http://www.wikidata.org/entity/L1108183	ἄεθλος noun 1696	ἄεθλος
 shared	ἔφηλις	noun	http://www.wikidata.org/entity/L1108615	ἔφηλις noun 39115	ἔφηλις
 shared	ἔφηλις	noun	http://www.wikidata.org/entity/L1108616	ἔφηλις noun 39115	ἔφηλις
 shared	ἰός	noun	http://www.wikidata.org/entity/L1102911	ἰός noun 43137	ἰός
@@ -59,11 +75,9 @@ several	ἱππότης	noun	http://www.wikidata.org/entity/L1104436	ἱππότ
 several	ἴψος	noun	http://www.wikidata.org/entity/L1107163	ἴψος noun 43883 ἴψος noun 43884	ἴψος
 several	ῥώξ	noun	http://www.wikidata.org/entity/L1106955	ῥώξ noun 79763 ῥώξ noun 79764	ῥώξ
 other part of speech	Αἰγαῖος	adjective	http://www.wikidata.org/entity/L1111846	Αἰγαῖος noun 1769	Αἰγαῖος
-other part of speech	Αἰγύπτιος	adjective	http://www.wikidata.org/entity/L1111525	Αἰγύπτιος noun 1855	Αἰγύπτιος
 other part of speech	Βάκχειος	adjective	http://www.wikidata.org/entity/L1111367	Βάκχειος noun 16449	Βάκχειος
 other part of speech	Γραικός	adjective	http://www.wikidata.org/entity/L1110986	Γραικός noun 19234	Γραικός
 other part of speech	Δήλιος	adjective	http://www.wikidata.org/entity/L1112794	Δήλιος noun 20503	Δήλιος
-other part of speech	Θεσσαλός	adjective	http://www.wikidata.org/entity/L1110958	Θεσσαλός noun 41459	Θεσσαλός
 other part of speech	Καλλιόπη	proper noun	http://www.wikidata.org/entity/L1095749	Καλλιόπη noun 44845	Καλλιόπη
 other part of speech	Κορίνθιος	adjective	http://www.wikidata.org/entity/L1112100	Κορίνθιος noun 50396	Κορίνθιος
 other part of speech	Λατῖνος	noun	http://www.wikidata.org/entity/L1102376	Λατῖνος adjective 52774	Λατῖνος
@@ -94,9 +108,11 @@ other part of speech	γλοιός	adjective	http://www.wikidata.org/entity/L1112
 other part of speech	γλωττοειδής	noun	http://www.wikidata.org/entity/L1108797	γλωττοειδής adjective 19011	γλωττοειδής
 other part of speech	γνωτός	noun	http://www.wikidata.org/entity/L1107873	γνωτός adjective 19088	γνωτός
 other part of speech	γνώριμος	noun	http://www.wikidata.org/entity/L1104507	γνώριμος adjective 19066	γνώριμος
+other part of speech	δέκα	noun	http://www.wikidata.org/entity/L1412206	δέκα numeral 100508	δέκα
 other part of speech	δέλτος	adjective	http://www.wikidata.org/entity/L1111795	δέλτος noun 20209	δέλτος
 other part of speech	δίδυμος	noun	http://www.wikidata.org/entity/L1102542	δίδυμος adjective 100178	δίδυμος
 other part of speech	δίοπος	adjective	http://www.wikidata.org/entity/L1113317	δίοπος noun 23116	δίοπος
+other part of speech	δίπολις	noun	http://www.wikidata.org/entity/L1104790	δίπολις adjective 100530	δίπολις
 other part of speech	δεῦρο	noun	http://www.wikidata.org/entity/L1104309	δεῦρο adverb 20417	δεῦρο
 other part of speech	διάδοχος	noun	http://www.wikidata.org/entity/L1104804	διάδοχος adjective 20847	διάδοχος
 other part of speech	δικαιάδικος	adjective	http://www.wikidata.org/entity/L1111781	δικαιάδικος noun 22802	δικαιάδικος
@@ -170,6 +186,7 @@ other part of speech	περίφρων	adjective	http://www.wikidata.org/entity/L
 other part of speech	πολέμιος	noun	http://www.wikidata.org/entity/L1105643	πολέμιος adjective 72067	πολέμιος
 other part of speech	πολιός	noun	http://www.wikidata.org/entity/L1104733	πολιός adjective 72118	πολιός
 other part of speech	πολυκλήϊς	adjective	http://www.wikidata.org/entity/L1112975	πολυκλήϊς noun 72548	πολυκλήϊς
+other part of speech	ποσός	adjective	http://www.wikidata.org/entity/L1111697	ποσός determiner 100507	ποσός
 other part of speech	πρέσβυς	adjective	http://www.wikidata.org/entity/L1111261	πρέσβυς noun 73752	πρέσβυς
 other part of speech	πρόδομος	adjective	http://www.wikidata.org/entity/L1112571	πρόδομος noun 74457	πρόδομος
 other part of speech	πρόμαχος	noun	http://www.wikidata.org/entity/L1105804	πρόμαχος adjective 75302	πρόμαχος
@@ -199,6 +216,7 @@ other part of speech	τιτύρινος	adjective	http://www.wikidata.org/entity
 other part of speech	τλήμων	adjective	http://www.wikidata.org/entity/L1112835	τλήμων noun 89381	τλήμων
 other part of speech	τοπογράφος	adjective	http://www.wikidata.org/entity/L1111008	τοπογράφος noun 89577	τοπογράφος
 other part of speech	τρήρων	adjective	http://www.wikidata.org/entity/L1113058	τρήρων noun 89857	τρήρων
+other part of speech	τρίβραχυς	noun	http://www.wikidata.org/entity/L1104260	τρίβραχυς adjective 100531	τρίβραχυς
 other part of speech	τρίπους	adjective	http://www.wikidata.org/entity/L1111214	τρίπους noun 90243	τρίπους
 other part of speech	τρίσμακαρ	adjective	http://www.wikidata.org/entity/L1111601	τρίσμακαρ noun 90299	τρίσμακαρ
 other part of speech	τρίφθογγος	adjective	http://www.wikidata.org/entity/L1111704	τρίφθογγος noun 90407	τρίφθογγος
@@ -294,7 +312,7 @@ other part of speech	ἴξαλος	noun	http://www.wikidata.org/entity/L1105479	
 other part of speech	ἵππουρος	noun	http://www.wikidata.org/entity/L1107111	ἵππουρος adjective 43329	ἵππουρος
 other part of speech	Ἰνδός	proper noun	http://www.wikidata.org/entity/L1012799	Ἰνδός noun 43057	Ἰνδός
 other part of speech	Ἰταλιώτης	proper noun	http://www.wikidata.org/entity/L1095745	Ἰταλιώτης noun 43767	Ἰταλιώτης
-other part of speech	Ἱσπανός	adjective	http://www.wikidata.org/entity/L1113297	Ἱσπανός noun 43644	Ἱσπανός
+other part of speech	Ἱσπανός	noun	http://www.wikidata.org/entity/L1108779	Ἱσπανός adjective 43644	Ἱσπανός
 other part of speech	Ἴλιος	adjective	http://www.wikidata.org/entity/L1112710	Ἴλιος noun 42946	Ἴλιος
 other part of speech	ὀκτάπους	adjective	http://www.wikidata.org/entity/L1111648	ὀκτάπους noun 61959	ὀκτάπους
 other part of speech	ὀκτώπους	noun	http://www.wikidata.org/entity/L1102985	ὀκτώπους adjective 62002	ὀκτώπους
@@ -518,7 +536,6 @@ none	Τραπεζούντιος	noun	http://www.wikidata.org/entity/L1104252		Τ
 none	Τραπεζούντιος	adjective	http://www.wikidata.org/entity/L1111581		Τραπεζούντιος
 none	Τραυσοί	noun	http://www.wikidata.org/entity/L1107783		Τραυσοί
 none	Τροιζήνιος	adjective	http://www.wikidata.org/entity/L1113229		Τροιζήνιος
-none	Τρωάς	noun	http://www.wikidata.org/entity/L1102306		Τρωάς
 none	Τρωϊκά	noun	http://www.wikidata.org/entity/L1105000		Τρωϊκά
 none	Τρῳός	noun	http://www.wikidata.org/entity/L1107331		Τρῳός
 none	Τρῳός	adjective	http://www.wikidata.org/entity/L1112729		Τρῳός
@@ -551,7 +568,6 @@ none	Χριστιανός	noun	http://www.wikidata.org/entity/L1108725		Χρισ
 none	Χριστός	proper noun	http://www.wikidata.org/entity/L229748		Χριστός
 none	έπω	verb	http://www.wikidata.org/entity/L1109767		έπω
 none	αἰδίλης	noun	http://www.wikidata.org/entity/L1105579		αἰδίλης
-none	αἰείμνηστος	adjective	http://www.wikidata.org/entity/L1113268		αἰείμνηστος
 none	αἰθαλός	noun	http://www.wikidata.org/entity/L1104600		αἰθαλός
 none	αἰθαλός	adjective	http://www.wikidata.org/entity/L1111785		αἰθαλός
 none	αἰπόλος	noun	http://www.wikidata.org/entity/L1106727		αἰπόλος
@@ -570,7 +586,6 @@ none	βάρβιτον	noun	http://www.wikidata.org/entity/L1104126		βάρβιτ
 none	βέλεκκος	noun	http://www.wikidata.org/entity/L1105552		βέλεκκος
 none	βέργαι	noun	http://www.wikidata.org/entity/L1107675		βέργαι
 none	βίη	noun	http://www.wikidata.org/entity/L1105577		βίη
-none	βακχεία	noun	http://www.wikidata.org/entity/L1108498		βακχεία
 none	βαλάντιον	noun	http://www.wikidata.org/entity/L1107610		βαλάντιον
 none	βαλαντίδιον	noun	http://www.wikidata.org/entity/L1104118		βαλαντίδιον
 none	βαμβάκινος	adjective	http://www.wikidata.org/entity/L1112209		βαμβάκινος
@@ -580,7 +595,6 @@ none	βασιλήϊον	noun	http://www.wikidata.org/entity/L1105700		βασιλ
 none	βασκᾶς	noun	http://www.wikidata.org/entity/L1108134		βασκᾶς
 none	βατταλογέω	verb	http://www.wikidata.org/entity/L1109438		βατταλογέω
 none	βαττολογία	noun	http://www.wikidata.org/entity/L1102700		βαττολογία
-none	βηλός	noun	http://www.wikidata.org/entity/L1107362		βηλός
 none	βιάζομαι	verb	http://www.wikidata.org/entity/L1109444		βιάζομαι
 none	βιαστέος	adjective	http://www.wikidata.org/entity/L1113354		βιαστέος
 none	βιζάκιον	noun	http://www.wikidata.org/entity/L1105876		βιζάκιον
@@ -618,7 +632,6 @@ none	γάλλος	noun	http://www.wikidata.org/entity/L1108314		γάλλος
 none	γάρρα	noun	http://www.wikidata.org/entity/L1108874		γάρρα
 none	γάρσανα	noun	http://www.wikidata.org/entity/L1103769		γάρσανα
 none	γέλος	noun	http://www.wikidata.org/entity/L1108291		γέλος
-none	γέννασις	noun	http://www.wikidata.org/entity/L1102121		γέννασις
 none	γένουβις	noun	http://www.wikidata.org/entity/L1107883		γένουβις
 none	γέντο	verb	http://www.wikidata.org/entity/L1109476		γέντο
 none	γέρδιος	noun	http://www.wikidata.org/entity/L1106163		γέρδιος
@@ -646,7 +659,6 @@ none	γλαῦξ	noun	http://www.wikidata.org/entity/L1102224		γλαῦξ
 none	γλούτια	noun	http://www.wikidata.org/entity/L1107858		γλούτια
 none	γλωσσίς	noun	http://www.wikidata.org/entity/L1104413		γλωσσίς
 none	γλωσσοπέτρα	noun	http://www.wikidata.org/entity/L1107602		γλωσσοπέτρα
-none	γλωχίς	noun	http://www.wikidata.org/entity/L1105585		γλωχίς
 none	γνοτέρα	noun	http://www.wikidata.org/entity/L1106636		γνοτέρα
 none	γοργόνιον	noun	http://www.wikidata.org/entity/L1107733		γοργόνιον
 none	γοσσύπιον	noun	http://www.wikidata.org/entity/L1105746		γοσσύπιον
@@ -659,20 +671,15 @@ none	γόργιλον	noun	http://www.wikidata.org/entity/L1107062		γόργιλ
 none	γᾶ	noun	http://www.wikidata.org/entity/L1108771		γᾶ
 none	δάνδηξ	noun	http://www.wikidata.org/entity/L1105431		δάνδηξ
 none	δάρπη	noun	http://www.wikidata.org/entity/L1105339		δάρπη
-none	δέκα	noun	http://www.wikidata.org/entity/L1412206		δέκα
 none	δένδρον	noun	http://www.wikidata.org/entity/L941735		δένδρον
-none	δέρη	noun	http://www.wikidata.org/entity/L1105687		δέρη
 none	δήνεα	noun	http://www.wikidata.org/entity/L1106900		δήνεα
 none	δήξ	noun	http://www.wikidata.org/entity/L1107467		δήξ
 none	δίδω	verb	http://www.wikidata.org/entity/L1109553		δίδω
-none	δίπολις	noun	http://www.wikidata.org/entity/L1104790		δίπολις
-none	δαΐζω	verb	http://www.wikidata.org/entity/L1109490		δαΐζω
 none	δαιμονιακός	adjective	http://www.wikidata.org/entity/L1113044		δαιμονιακός
 none	δασεῖα	noun	http://www.wikidata.org/entity/L1104211		δασεῖα
 none	δείδω	verb	http://www.wikidata.org/entity/L1109502		δείδω
 none	δεδώνη	noun	http://www.wikidata.org/entity/L1106609		δεδώνη
 none	δεικνύω	verb	http://www.wikidata.org/entity/L1109504		δεικνύω
-none	δελφίνιον	noun	http://www.wikidata.org/entity/L1106374		δελφίνιον
 none	δερματοθήκη	noun	http://www.wikidata.org/entity/L1105696		δερματοθήκη
 none	δημεῖον	noun	http://www.wikidata.org/entity/L1108773		δημεῖον
 none	δημιόπρατος	adjective	http://www.wikidata.org/entity/L1112653		δημιόπρατος
@@ -699,14 +706,12 @@ none	δολοφρονέων	adjective	http://www.wikidata.org/entity/L1113074		�
 none	δοτική	noun	http://www.wikidata.org/entity/L1104379		δοτική
 none	δοτικοφανής	adjective	http://www.wikidata.org/entity/L1111807		δοτικοφανής
 none	δούλη	noun	http://www.wikidata.org/entity/L1103542		δούλη
-none	δοῦμος	noun	http://www.wikidata.org/entity/L1107867		δοῦμος
 none	δρακοντία	noun	http://www.wikidata.org/entity/L1104651		δρακοντία
 none	δρακόντινος	adjective	http://www.wikidata.org/entity/L1112251		δρακόντινος
 none	δρακόντιος	adjective	http://www.wikidata.org/entity/L1111802		δρακόντιος
 none	δυσ-	prefix	http://www.wikidata.org/entity/L1131463		
 none	δυσμαί	noun	http://www.wikidata.org/entity/L1108955		δυσμαί
 none	δυωδέκατος	adjective	http://www.wikidata.org/entity/L1112979		δυωδέκατος
-none	δωδεκάεδρον	noun	http://www.wikidata.org/entity/L1108778		δωδεκάεδρον
 none	δωρίς	noun	http://www.wikidata.org/entity/L1107508		δωρίς
 none	δόγια	noun	http://www.wikidata.org/entity/L1108435		δόγια
 none	δύνω	verb	http://www.wikidata.org/entity/L1109575		δύνω
@@ -722,7 +727,6 @@ none	εἲρειν	verb	http://www.wikidata.org/entity/L1020946
 none	εἲρων	noun	http://www.wikidata.org/entity/L1020945		
 none	εἶ	noun	http://www.wikidata.org/entity/L1102935		εἶ
 none	εὐαγγελίζω	verb	http://www.wikidata.org/entity/L1109136		εὐαγγελίζω
-none	εὐθεῖα	noun	http://www.wikidata.org/entity/L1104906		εὐθεῖα
 none	εὐθυντηρία	noun	http://www.wikidata.org/entity/L1102133		εὐθυντηρία
 none	εὐφημίζω	verb	http://www.wikidata.org/entity/L1109806		εὐφημίζω
 none	εὔληρα	noun	http://www.wikidata.org/entity/L1105175		εὔληρα
@@ -797,7 +801,6 @@ none	καταλυτής	noun	http://www.wikidata.org/entity/L1108919		καταλ
 none	καταπέλτης	noun	http://www.wikidata.org/entity/L1103045		καταπέλτης
 none	καταπελτικός	adjective	http://www.wikidata.org/entity/L1111314		καταπελτικός
 none	κατηχητής	noun	http://www.wikidata.org/entity/L1103669		κατηχητής
-none	κατηχητικός	adjective	http://www.wikidata.org/entity/L1111321		κατηχητικός
 none	κατοίκια	noun	http://www.wikidata.org/entity/L1108854		κατοίκια
 none	κατοίκιος	adjective	http://www.wikidata.org/entity/L1113347		κατοίκιος
 none	κατοικέσια	noun	http://www.wikidata.org/entity/L1108851		κατοικέσια
@@ -816,7 +819,6 @@ none	κηπαία	noun	http://www.wikidata.org/entity/L1108318		κηπαία
 none	κηρύττω	verb	http://www.wikidata.org/entity/L1109998		κηρύττω
 none	κλάδινος	adjective	http://www.wikidata.org/entity/L1112724		κλάδινος
 none	κλεινός	adjective	http://www.wikidata.org/entity/L1111693		κλεινός
-none	κληΐς	noun	http://www.wikidata.org/entity/L1106811		κληΐς
 none	κλητική	noun	http://www.wikidata.org/entity/L1102512		κλητική
 none	κλισίη	noun	http://www.wikidata.org/entity/L1105567		κλισίη
 none	κνίδη	noun	http://www.wikidata.org/entity/L1103652		κνίδη
@@ -834,10 +836,8 @@ none	κοπροφάγος	adjective	http://www.wikidata.org/entity/L1112863		κ�
 none	κορινθιάζομαι	verb	http://www.wikidata.org/entity/L1110025		κορινθιάζομαι
 none	κορυθαίολος	adjective	http://www.wikidata.org/entity/L1111840		κορυθαίολος
 none	κουλεός	noun	http://www.wikidata.org/entity/L1104657		κουλεός
-none	κοχλίας	noun	http://www.wikidata.org/entity/L1103457		κοχλίας
 none	κούρευμα	noun	http://www.wikidata.org/entity/L1104285		κούρευμα
 none	κούρη	noun	http://www.wikidata.org/entity/L1104753		κούρη
-none	κρέμβαλα	noun	http://www.wikidata.org/entity/L1106442		κρέμβαλα
 none	κρέων	noun	http://www.wikidata.org/entity/L1104852		κρέων
 none	κραιαίνω	verb	http://www.wikidata.org/entity/L1110030		κραιαίνω
 none	κρεμῶ	verb	http://www.wikidata.org/entity/L1110034		κρεμῶ
@@ -852,7 +852,6 @@ none	κρωβύλος	noun	http://www.wikidata.org/entity/L1106965		κρωβύλ
 none	κρόσσαι	noun	http://www.wikidata.org/entity/L1108114		κρόσσαι
 none	κρῖμα	noun	http://www.wikidata.org/entity/L1104939		κρῖμα
 none	κτέρεα	noun	http://www.wikidata.org/entity/L1107699		κτέρεα
-none	κτίδεος	adjective	http://www.wikidata.org/entity/L1112840		κτίδεος
 none	κυμινοθήκη	noun	http://www.wikidata.org/entity/L1107029		κυμινοθήκη
 none	κυνοκέφαλος	noun	http://www.wikidata.org/entity/L1103947		κυνοκέφαλος
 none	κυνόγλωσσον	noun	http://www.wikidata.org/entity/L1106985		κυνόγλωσσον
@@ -904,8 +903,6 @@ none	λωγάνιον	noun	http://www.wikidata.org/entity/L1108119		λωγάνι
 none	λύται	noun	http://www.wikidata.org/entity/L1108892		λύται
 none	λύτειρα	noun	http://www.wikidata.org/entity/L1108906		λύτειρα
 none	λώβηξ	noun	http://www.wikidata.org/entity/L1106542		λώβηξ
-none	μάγος	noun	http://www.wikidata.org/entity/L1101953		μάγος
-none	μάγος	adjective	http://www.wikidata.org/entity/L1110840		μάγος
 none	μάδαρα	noun	http://www.wikidata.org/entity/L1107994		μάδαρα
 none	μάδρυα	noun	http://www.wikidata.org/entity/L1108447		μάδρυα
 none	μάτηρ	noun	http://www.wikidata.org/entity/L1103864		μάτηρ
@@ -914,7 +911,6 @@ none	μάχιμος	adjective	http://www.wikidata.org/entity/L1112728		μάχι�
 none	μέδομαι	verb	http://www.wikidata.org/entity/L1110101		μέδομαι
 none	μέδων	noun	http://www.wikidata.org/entity/L1104555		μέδων
 none	μέλδομαι	verb	http://www.wikidata.org/entity/L1110109		μέλδομαι
-none	μέλπηθρα	noun	http://www.wikidata.org/entity/L1108192		μέλπηθρα
 none	μέμονα	verb	http://www.wikidata.org/entity/L1110113		μέμονα
 none	μέσος	adjective	http://www.wikidata.org/entity/L1110863		μέσος
 none	μήδεα	noun	http://www.wikidata.org/entity/L1104778		μήδεα
@@ -963,12 +959,10 @@ none	μυακάνθινος	adjective	http://www.wikidata.org/entity/L1112679		�
 none	μυγαλέη	noun	http://www.wikidata.org/entity/L1107719		μυγαλέη
 none	μυρίκινος	adjective	http://www.wikidata.org/entity/L1112201		μυρίκινος
 none	μυροβλύτης	noun	http://www.wikidata.org/entity/L1106992		μυροβλύτης
-none	μόρρια	noun	http://www.wikidata.org/entity/L1107711		μόρρια
 none	μύκλος	noun	http://www.wikidata.org/entity/L1108064		μύκλος
 none	μᾶκος	noun	http://www.wikidata.org/entity/L1103142		μᾶκος
 none	μῆκος	noun	http://www.wikidata.org/entity/L1103145		μῆκος
 none	μῆρα	noun	http://www.wikidata.org/entity/L1104513		μῆρα
-none	μῦα	noun	http://www.wikidata.org/entity/L1107736		μῦα
 none	μῶρος	adjective	http://www.wikidata.org/entity/L1113246		μῶρος
 none	νήϊος	adjective	http://www.wikidata.org/entity/L1113361		νήϊος
 none	ναυσία	noun	http://www.wikidata.org/entity/L1104366		ναυσία
@@ -982,11 +976,9 @@ none	νεμεσσητός	adjective	http://www.wikidata.org/entity/L1112737		ν�
 none	νευρή	noun	http://www.wikidata.org/entity/L1107235		νευρή
 none	νεφέλη	noun	http://www.wikidata.org/entity/L1102095		νεφέλη
 none	νεφρῖτις	noun	http://www.wikidata.org/entity/L1108842		νεφρῖτις
-none	νεότας	noun	http://www.wikidata.org/entity/L1106588		νεότας
 none	νηρίτης	noun	http://www.wikidata.org/entity/L1105767		νηρίτης
 none	νικηφόρος	adjective	http://www.wikidata.org/entity/L1111533		νικηφόρος
 none	νικύλεον	noun	http://www.wikidata.org/entity/L1105477		νικύλεον
-none	νυχθήμερον	noun	http://www.wikidata.org/entity/L1103007		νυχθήμερον
 none	νόστιμον	noun	http://www.wikidata.org/entity/L1105061		νόστιμον
 none	νύμφα	noun	http://www.wikidata.org/entity/L1108689		νύμφα
 none	νῦ	noun	http://www.wikidata.org/entity/L1102404		νῦ
@@ -996,9 +988,7 @@ none	ξείνιον	noun	http://www.wikidata.org/entity/L1106846		ξείνιον
 none	ξείνιος	adjective	http://www.wikidata.org/entity/L1112568		ξείνιος
 none	ξηρά	noun	http://www.wikidata.org/entity/L1103764		ξηρά
 none	ξυγγένεια	noun	http://www.wikidata.org/entity/L1108670		ξυγγένεια
-none	ξυγγενής	adjective	http://www.wikidata.org/entity/L1112618		ξυγγενής
 none	ξυγγνώμη	noun	http://www.wikidata.org/entity/L1108741		ξυγγνώμη
-none	ξυγγράφω	verb	http://www.wikidata.org/entity/L1110187		ξυγγράφω
 none	ξυλική	noun	http://www.wikidata.org/entity/L1104224		ξυλική
 none	ξυλλαμβάνω	verb	http://www.wikidata.org/entity/L1110189		ξυλλαμβάνω
 none	ξυμβαίνω	verb	http://www.wikidata.org/entity/L1110190		ξυμβαίνω
@@ -1013,14 +1003,10 @@ none	ξυνήθης	adjective	http://www.wikidata.org/entity/L1112596		ξυνή�
 none	ξυνίημι	verb	http://www.wikidata.org/entity/L1110198		ξυνίημι
 none	ξυνίστημι	verb	http://www.wikidata.org/entity/L1110199		ξυνίστημι
 none	ξυναλλάττω	verb	http://www.wikidata.org/entity/L1110196		ξυναλλάττω
-none	ξυνεπιτίθημι	verb	http://www.wikidata.org/entity/L1110197		ξυνεπιτίθημι
 none	ξυνθήκη	noun	http://www.wikidata.org/entity/L1108869		ξυνθήκη
-none	ξυνοικίζω	verb	http://www.wikidata.org/entity/L1110201		ξυνοικίζω
-none	ξυντίθημι	verb	http://www.wikidata.org/entity/L1110202		ξυντίθημι
 none	ξυντυχία	noun	http://www.wikidata.org/entity/L1108744		ξυντυχία
 none	ξύγκειμαι	verb	http://www.wikidata.org/entity/L1110188		ξύγκειμαι
 none	ξύμβουλος	noun	http://www.wikidata.org/entity/L1104877		ξύμβουλος
-none	ξύμμαχος	adjective	http://www.wikidata.org/entity/L1112082		ξύμμαχος
 none	ξύμπας	adjective	http://www.wikidata.org/entity/L1112111		ξύμπας
 none	ξύμφορος	adjective	http://www.wikidata.org/entity/L1113259		ξύμφορος
 none	ξύνοιδα	verb	http://www.wikidata.org/entity/L1110200		ξύνοιδα
@@ -1038,13 +1024,11 @@ none	πάτρη	noun	http://www.wikidata.org/entity/L1105893		πάτρη
 none	πάτρια	noun	http://www.wikidata.org/entity/L1105709		πάτρια
 none	πάϊς	noun	http://www.wikidata.org/entity/L1104632		πάϊς
 none	πέλανος	noun	http://www.wikidata.org/entity/L1106095		πέλανος
-none	πέλλυτρα	noun	http://www.wikidata.org/entity/L1107437		πέλλυτρα
 none	πέπων	adjective	http://www.wikidata.org/entity/L1111740		πέπων
 none	πέταλος	adjective	http://www.wikidata.org/entity/L1111038		πέταλος
 none	πέταυρον	noun	http://www.wikidata.org/entity/L1105441		πέταυρον
 none	πέτρη	noun	http://www.wikidata.org/entity/L1105809		πέτρη
 none	πήρη	noun	http://www.wikidata.org/entity/L1108743		πήρη
-none	πίνινος	adjective	http://www.wikidata.org/entity/L1112742		πίνινος
 none	πίσινος	adjective	http://www.wikidata.org/entity/L1112285		πίσινος
 none	πίσον	noun	http://www.wikidata.org/entity/L1105017		πίσον
 none	πίτα	noun	http://www.wikidata.org/entity/L1103239		πίτα
@@ -1080,7 +1064,6 @@ none	περισπωμένη	noun	http://www.wikidata.org/entity/L1104343		περ
 none	περισφύριον	noun	http://www.wikidata.org/entity/L1108944		περισφύριον
 none	περσέϊνος	adjective	http://www.wikidata.org/entity/L1112789		περσέϊνος
 none	πετεηνός	adjective	http://www.wikidata.org/entity/L1112518		πετεηνός
-none	πετεινόν	noun	http://www.wikidata.org/entity/L1103767		πετεινόν
 none	πευκέδανος	noun	http://www.wikidata.org/entity/L1103225		πευκέδανος
 none	πευκεδνής	adjective	http://www.wikidata.org/entity/L1111143		πευκεδνής
 none	πινακόγραφος	noun	http://www.wikidata.org/entity/L1106339		πινακόγραφος
@@ -1098,15 +1081,12 @@ none	πολῠ́γλωττος	adjective	http://www.wikidata.org/entity/L1225662
 none	πορνογράφος	noun	http://www.wikidata.org/entity/L1102627		πορνογράφος
 none	πορφυρογέννητος	adjective	http://www.wikidata.org/entity/L1113430		πορφυρογέννητος
 none	ποστός	adjective	http://www.wikidata.org/entity/L1113371		ποστός
-none	ποσός	adjective	http://www.wikidata.org/entity/L1111697		ποσός
 none	ποτιδέγμενος	adjective	http://www.wikidata.org/entity/L1112567		ποτιδέγμενος
-none	ποτόν	noun	http://www.wikidata.org/entity/L1108832		ποτόν
 none	πρίσμα	noun	http://www.wikidata.org/entity/L1103343		πρίσμα
 none	πραικόκιον	noun	http://www.wikidata.org/entity/L1103083		πραικόκιον
 none	πραπίς	noun	http://www.wikidata.org/entity/L1102753		πραπίς
 none	πρεσβύτερος	noun	http://www.wikidata.org/entity/L1103512		πρεσβύτερος
 none	πρηΰς	adjective	http://www.wikidata.org/entity/L1112105		πρηΰς
-none	πρηνής	adjective	http://www.wikidata.org/entity/L1111244		πρηνής
 none	προΐσχω	verb	http://www.wikidata.org/entity/L1110420		προΐσχω
 none	προίξ	noun	http://www.wikidata.org/entity/L1103557		προίξ
 none	προλεγόμενον	noun	http://www.wikidata.org/entity/L1500603		
@@ -1165,7 +1145,6 @@ none	σκιαγράφος	noun	http://www.wikidata.org/entity/L1107009		σκια
 none	σκιαδηφόρος	noun	http://www.wikidata.org/entity/L1108168		σκιαδηφόρος
 none	σκοπιή	noun	http://www.wikidata.org/entity/L1108764		σκοπιή
 none	σκορπίουρον	noun	http://www.wikidata.org/entity/L1108311		σκορπίουρον
-none	σκυτοτόμος	noun	http://www.wikidata.org/entity/L1107018		σκυτοτόμος
 none	σκᾶπος	noun	http://www.wikidata.org/entity/L1103721		σκᾶπος
 none	σκῦλα	noun	http://www.wikidata.org/entity/L1105246		σκῦλα
 none	σμίλινος	adjective	http://www.wikidata.org/entity/L1112167		σμίλινος
@@ -1221,7 +1200,6 @@ none	ταπεινωτικός	adjective	http://www.wikidata.org/entity/L1110914	
 none	ταυροφάγος	adjective	http://www.wikidata.org/entity/L1112941		ταυροφάγος
 none	ταχυθάνατος	adjective	http://www.wikidata.org/entity/L1113107		ταχυθάνατος
 none	τείρεα	noun	http://www.wikidata.org/entity/L1107745		τείρεα
-none	τερέβινθος	noun	http://www.wikidata.org/entity/L1108946		τερέβινθος
 none	τερατολόγος	noun	http://www.wikidata.org/entity/L1107978		τερατολόγος
 none	τετράκυκλος	adjective	http://www.wikidata.org/entity/L1113197		τετράκυκλος
 none	τεχνογράφος	noun	http://www.wikidata.org/entity/L1107859		τεχνογράφος
@@ -1231,21 +1209,16 @@ none	τηλικοῦτος	adjective	http://www.wikidata.org/entity/L1113374		τ
 none	τιμά	noun	http://www.wikidata.org/entity/L1105095		τιμά
 none	τράγινος	adjective	http://www.wikidata.org/entity/L1112202		τράγινος
 none	τράγω	verb	http://www.wikidata.org/entity/L1110664		τράγω
-none	τρίβραχυς	noun	http://www.wikidata.org/entity/L1104260		τρίβραχυς
 none	τρίγωνον	noun	http://www.wikidata.org/entity/L1103162		τρίγωνον
-none	τραύξανα	noun	http://www.wikidata.org/entity/L1105130		τραύξανα
 none	τρεισκαίδεκα	noun	http://www.wikidata.org/entity/L1412207		τρεισκαίδεκα
 none	τρεῖς	noun	http://www.wikidata.org/entity/L1412204		τρεῖς
-none	τριακοντούτης	adjective	http://www.wikidata.org/entity/L1113092		τριακοντούτης
 none	τροχιλία	noun	http://www.wikidata.org/entity/L1108653		τροχιλία
 none	τρωγάλια	noun	http://www.wikidata.org/entity/L1108396		τρωγάλια
-none	τρύγινος	adjective	http://www.wikidata.org/entity/L1112711		τρύγινος
 none	τυραννέω	verb	http://www.wikidata.org/entity/L1110675		τυραννέω
 none	τύρρις	noun	http://www.wikidata.org/entity/L1108677		τύρρις
 none	τύχα	noun	http://www.wikidata.org/entity/L1105654		τύχα
 none	φίλαμα	noun	http://www.wikidata.org/entity/L1104711		φίλαμα
 none	φαρέτρη	noun	http://www.wikidata.org/entity/L1107360		φαρέτρη
-none	φασιανός	noun	http://www.wikidata.org/entity/L1103147		φασιανός
 none	φιλοπτόλεμος	adjective	http://www.wikidata.org/entity/L1113223		φιλοπτόλεμος
 none	φιλτροδότης	noun	http://www.wikidata.org/entity/L1107798		φιλτροδότης
 none	φοβία	noun	http://www.wikidata.org/entity/L402882		
@@ -1259,7 +1232,6 @@ none	φωτο-	prefix	http://www.wikidata.org/entity/L1175223
 none	φώνημᾰ	noun	http://www.wikidata.org/entity/L748694		
 none	φώς	noun	http://www.wikidata.org/entity/L1103493		φώς
 none	φῆλος	adjective	http://www.wikidata.org/entity/L1113081		φῆλος
-none	χάζομαι	verb	http://www.wikidata.org/entity/L1110748		χάζομαι
 none	χάλυψ	noun	http://www.wikidata.org/entity/L1104598		χάλυψ
 none	χάννη	noun	http://www.wikidata.org/entity/L1107715		χάννη
 none	χαίτα	noun	http://www.wikidata.org/entity/L1104620		χαίτα
@@ -1273,7 +1245,6 @@ none	χερούβ	noun	http://www.wikidata.org/entity/L1108254		χερούβ
 none	χηραμός	noun	http://www.wikidata.org/entity/L1106474		χηραμός
 none	χιλιοδύναμις	noun	http://www.wikidata.org/entity/L1107874		χιλιοδύναμις
 none	χλαμυδουργός	noun	http://www.wikidata.org/entity/L1108089		χλαμυδουργός
-none	χνόη	noun	http://www.wikidata.org/entity/L1108885		χνόη
 none	χοάνη	noun	http://www.wikidata.org/entity/L1107202		χοάνη
 none	χοραγός	noun	http://www.wikidata.org/entity/L1102199		χοραγός
 none	χοραύλης	noun	http://www.wikidata.org/entity/L1108072		χοραύλης
@@ -1291,10 +1262,8 @@ none	ἀ-	prefix	http://www.wikidata.org/entity/L36457
 none	ἀΐδηλος	adjective	http://www.wikidata.org/entity/L1112801		ἀΐδηλος
 none	ἀέθλιον	noun	http://www.wikidata.org/entity/L1106087		ἀέθλιον
 none	ἀήρ	noun	http://www.wikidata.org/entity/L1101995		ἀήρ
-none	ἀβαδής	adjective	http://www.wikidata.org/entity/L1113238		ἀβαδής
 none	ἀββα	noun	http://www.wikidata.org/entity/L1102016		ἀββα
 none	ἀββᾶς	noun	http://www.wikidata.org/entity/L1103153		ἀββᾶς
-none	ἀγαθοποιΐα	noun	http://www.wikidata.org/entity/L1104097		ἀγαθοποιΐα
 none	ἀγαθουργός	adjective	http://www.wikidata.org/entity/L1113358		ἀγαθουργός
 none	ἀγαλματοθήκη	noun	http://www.wikidata.org/entity/L1106377		ἀγαλματοθήκη
 none	ἀγγήϊον	noun	http://www.wikidata.org/entity/L1107876		ἀγγήϊον
@@ -1364,7 +1333,6 @@ none	ἀράριζα	noun	http://www.wikidata.org/entity/L1106829		ἀράριζ
 none	ἀρήν	noun	http://www.wikidata.org/entity/L1102878		ἀρήν
 none	ἀρήϊος	adjective	http://www.wikidata.org/entity/L1112345		ἀρήϊος
 none	ἀργάεις	adjective	http://www.wikidata.org/entity/L1112832		ἀργάεις
-none	ἀργυροῦς	adjective	http://www.wikidata.org/entity/L1111920		ἀργυροῦς
 none	ἀργυρόλιθος	noun	http://www.wikidata.org/entity/L1107422		ἀργυρόλιθος
 none	ἀργυρῖτις	noun	http://www.wikidata.org/entity/L1107430		ἀργυρῖτις
 none	ἀργᾶς	adjective	http://www.wikidata.org/entity/L1112831		ἀργᾶς
@@ -1375,17 +1343,14 @@ none	ἀριθμητικόν	noun	http://www.wikidata.org/entity/L1104467		ἀρ
 none	ἀρκάνη	noun	http://www.wikidata.org/entity/L1107991		ἀρκάνη
 none	ἀρκόφθαλμον	noun	http://www.wikidata.org/entity/L1107338		ἀρκόφθαλμον
 none	ἀρσενοκοίτης	noun	http://www.wikidata.org/entity/L1104135		ἀρσενοκοίτης
-none	ἀρτίαλα	noun	http://www.wikidata.org/entity/L1108361		ἀρτίαλα
 none	ἀρτύς	noun	http://www.wikidata.org/entity/L1103597		ἀρτύς
 none	ἀρυβαλίς	noun	http://www.wikidata.org/entity/L1104724		ἀρυβαλίς
-none	ἀρύτω	verb	http://www.wikidata.org/entity/L1109402		ἀρύτω
 none	ἀσήμινος	adjective	http://www.wikidata.org/entity/L1112509		ἀσήμινος
 none	ἀσθενέω	verb	http://www.wikidata.org/entity/L1109406		ἀσθενέω
 none	ἀσπάραγος	noun	http://www.wikidata.org/entity/L1108971		ἀσπάραγος
 none	ἀσφοδελός	adjective	http://www.wikidata.org/entity/L1111683		ἀσφοδελός
 none	ἀσύνδετον	noun	http://www.wikidata.org/entity/L1104220		ἀσύνδετον
 none	ἀτασθαλίη	noun	http://www.wikidata.org/entity/L1105668		ἀτασθαλίη
-none	ἀφραδίη	noun	http://www.wikidata.org/entity/L1108747		ἀφραδίη
 none	ἀφροδισιακός	adjective	http://www.wikidata.org/entity/L1113041		ἀφροδισιακός
 none	ἀχερωΐς	noun	http://www.wikidata.org/entity/L1108007		ἀχερωΐς
 none	ἀχράδινος	adjective	http://www.wikidata.org/entity/L1112827		ἀχράδινος
@@ -1402,7 +1367,6 @@ none	ἄβακτος	adjective	http://www.wikidata.org/entity/L1113378		ἄβα�
 none	ἄγγουρον	noun	http://www.wikidata.org/entity/L1104914		ἄγγουρον
 none	ἄδρυα	noun	http://www.wikidata.org/entity/L1107145		ἄδρυα
 none	ἄδυτον	noun	http://www.wikidata.org/entity/L1102257		ἄδυτον
-none	ἄεθλος	noun	http://www.wikidata.org/entity/L1108183		ἄεθλος
 none	ἄκαρι	noun	http://www.wikidata.org/entity/L1105032		ἄκαρι
 none	ἄκινος	noun	http://www.wikidata.org/entity/L1106103		ἄκινος
 none	ἄκοιτις	noun	http://www.wikidata.org/entity/L1104423		ἄκοιτις
@@ -1410,7 +1374,6 @@ none	ἄκορος	noun	http://www.wikidata.org/entity/L1104233		ἄκορος
 none	ἄλαρα	noun	http://www.wikidata.org/entity/L1108058		ἄλαρα
 none	ἄλβος	adjective	http://www.wikidata.org/entity/L1110974		ἄλβος
 none	ἄλειαρ	noun	http://www.wikidata.org/entity/L1108709		ἄλειαρ
-none	ἄλιξ	noun	http://www.wikidata.org/entity/L1106434		ἄλιξ
 none	ἄλυπον	noun	http://www.wikidata.org/entity/L1107930		ἄλυπον
 none	ἄμβολα	noun	http://www.wikidata.org/entity/L1108137		ἄμβολα
 none	ἄμητος	noun	http://www.wikidata.org/entity/L1108737		ἄμητος
@@ -1477,10 +1440,8 @@ none	ἐέργω	verb	http://www.wikidata.org/entity/L1109590		ἐέργω
 none	ἐΰξοος	adjective	http://www.wikidata.org/entity/L1112324		ἐΰξοος
 none	ἐΰσσελμος	adjective	http://www.wikidata.org/entity/L1112441		ἐΰσσελμος
 none	ἐΰτροχος	adjective	http://www.wikidata.org/entity/L1112647		ἐΰτροχος
-none	ἐγκοίλια	noun	http://www.wikidata.org/entity/L1108018		ἐγκοίλια
 none	ἐγκρασίχολος	noun	http://www.wikidata.org/entity/L1107640		ἐγκρασίχολος
 none	ἐγκυκλοπαιδεία	noun	http://www.wikidata.org/entity/L1108961		ἐγκυκλοπαιδεία
-none	ἐγρεκύδοιμος	adjective	http://www.wikidata.org/entity/L1113337		ἐγρεκύδοιμος
 none	ἐγχειρίδιον	noun	http://www.wikidata.org/entity/L1103956		ἐγχειρίδιον
 none	ἐδάην	verb	http://www.wikidata.org/entity/L1109587		ἐδάην
 none	ἐεικοστός	adjective	http://www.wikidata.org/entity/L1113266		ἐεικοστός
@@ -1521,7 +1482,6 @@ none	ἐρωή	noun	http://www.wikidata.org/entity/L1108523		ἐρωή
 none	ἐρωή	noun	http://www.wikidata.org/entity/L1108524		ἐρωή
 none	ἐρωμένη	noun	http://www.wikidata.org/entity/L1104027		ἐρωμένη
 none	ἐρύομαι	verb	http://www.wikidata.org/entity/L1109787		ἐρύομαι
-none	ἐρώμενος	noun	http://www.wikidata.org/entity/L1101852		ἐρώμενος
 none	ἐρῶν	noun	http://www.wikidata.org/entity/L1104702		ἐρῶν
 none	ἐσγράφω	verb	http://www.wikidata.org/entity/L1109790		ἐσγράφω
 none	ἐσθλά	noun	http://www.wikidata.org/entity/L1104731		ἐσθλά
@@ -1553,11 +1513,9 @@ none	ἔμπετρον	noun	http://www.wikidata.org/entity/L1107535		ἔμπετ
 none	ἔμπορος	noun	http://www.wikidata.org/entity/L1104683		ἔμπορος
 none	ἔναρα	noun	http://www.wikidata.org/entity/L1106512		ἔναρα
 none	ἔντεα	noun	http://www.wikidata.org/entity/L1105887		ἔντεα
-none	ἔντομον	noun	http://www.wikidata.org/entity/L1103784		ἔντομον
 none	ἔορ	noun	http://www.wikidata.org/entity/L1102711		ἔορ
 none	ἔπεφνον	verb	http://www.wikidata.org/entity/L1109713		ἔπεφνον
 none	ἔπορον	verb	http://www.wikidata.org/entity/L1109764		ἔπορον
-none	ἔτυμον	noun	http://www.wikidata.org/entity/L305		ἔτυμον
 none	ἔφαγον	verb	http://www.wikidata.org/entity/L1109810		ἔφαγον
 none	ἔῃ	verb	http://www.wikidata.org/entity/L1109592		ἔῃ
 none	ἕλειον	noun	http://www.wikidata.org/entity/L309608		
@@ -1582,7 +1540,6 @@ none	ἠΐθεος	noun	http://www.wikidata.org/entity/L1102934		ἠΐθεος
 none	ἠέλιος	noun	http://www.wikidata.org/entity/L1104435		ἠέλιος
 none	ἠΰκομος	adjective	http://www.wikidata.org/entity/L1112230		ἠΰκομος
 none	ἠΰς	adjective	http://www.wikidata.org/entity/L1113284		ἠΰς
-none	ἠθμός	noun	http://www.wikidata.org/entity/L1107121		ἠθμός
 none	ἠλάκατα	noun	http://www.wikidata.org/entity/L1108947		ἠλάκατα
 none	ἠλακάτη	noun	http://www.wikidata.org/entity/L1104661		ἠλακάτη
 none	ἠπίολος	noun	http://www.wikidata.org/entity/L1106573		ἠπίολος
@@ -1662,13 +1619,10 @@ none	ὀδμή	noun	http://www.wikidata.org/entity/L1102703		ὀδμή
 none	ὀδών	noun	http://www.wikidata.org/entity/L1103068		ὀδών
 none	ὀκρίς	adjective	http://www.wikidata.org/entity/L1111587		ὀκρίς
 none	ὀμίχλη	noun	http://www.wikidata.org/entity/L1103984		ὀμίχλη
-none	ὀμνύω	verb	http://www.wikidata.org/entity/L1110233		ὀμνύω
 none	ὀνήμενος	adjective	http://www.wikidata.org/entity/L1113425		ὀνήμενος
 none	ὀνομαστική	noun	http://www.wikidata.org/entity/L1104957		ὀνομαστική
-none	ὀνομαστικόν	noun	http://www.wikidata.org/entity/L1102301		ὀνομαστικόν
 none	ὀνόχειλος	noun	http://www.wikidata.org/entity/L1106935		ὀνόχειλος
 none	ὀξεῖα	noun	http://www.wikidata.org/entity/L1104208		ὀξεῖα
-none	ὀξυόεις	adjective	http://www.wikidata.org/entity/L1112474		ὀξυόεις
 none	ὀρθοδίκαιος	adjective	http://www.wikidata.org/entity/L1113264		ὀρθοδίκαιος
 none	ὀστρακῖτις	noun	http://www.wikidata.org/entity/L1106579		ὀστρακῖτις
 none	ὀφρύς	noun	http://www.wikidata.org/entity/L1102583		ὀφρύς
@@ -1737,7 +1691,6 @@ none	ῥινότμητος	adjective	http://www.wikidata.org/entity/L1113423		�
 none	ῥοδόπαχυς	adjective	http://www.wikidata.org/entity/L1113314		ῥοδόπαχυς
 none	ῥυπαρογράφος	adjective	http://www.wikidata.org/entity/L1112969		ῥυπαρογράφος
 none	ῥυπαροφάγος	adjective	http://www.wikidata.org/entity/L1112868		ῥυπαροφάγος
-none	ῥωμαΐζω	verb	http://www.wikidata.org/entity/L1110489		ῥωμαΐζω
 none	ῥόγχος	noun	http://www.wikidata.org/entity/L1108589		ῥόγχος
 none	ῥᾴθυμος	adjective	http://www.wikidata.org/entity/L1113083		ῥᾴθυμος
 none	ῥῶ	noun	http://www.wikidata.org/entity/L1103716		ῥῶ

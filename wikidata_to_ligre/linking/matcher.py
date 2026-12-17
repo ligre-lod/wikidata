@@ -1,6 +1,8 @@
 from collections import Counter
 from dataclasses import dataclass
 
+from ..rdf import text_key
+
 ONE = "one"
 SHARED = "shared"
 SEVERAL = "several"
@@ -33,9 +35,19 @@ def match_lexeme(lexeme, lemma_bank):
     return Match(lexeme, NONE, candidates)
 
 
+def has_label(match):
+    return match.lemma.label in map(text_key, match.lexeme.lemmas)
+
+
 def match_all(lexemes, lemma_bank):
     matches = [match_lexeme(lexeme, lemma_bank) for lexeme in lexemes]
-    lexemes_per_lemma = Counter(match.lemma.iri for match in matches if match.status == ONE)
-    return [Match(match.lexeme, SHARED, (match.lemma,))
-            if match.status == ONE and lexemes_per_lemma[match.lemma.iri] > 1 else match
+    linked = [match for match in matches if match.status == ONE]
+    lexemes_per_lemma = Counter(match.lemma.iri for match in linked)
+    labelled_per_lemma = Counter(match.lemma.iri for match in linked if has_label(match))
+
+    def keeps_link(match):
+        shared = lexemes_per_lemma[match.lemma.iri] > 1
+        return not shared or (has_label(match) and labelled_per_lemma[match.lemma.iri] == 1)
+
+    return [Match(match.lexeme, SHARED, (match.lemma,)) if match.status == ONE and not keeps_link(match) else match
             for match in matches]
